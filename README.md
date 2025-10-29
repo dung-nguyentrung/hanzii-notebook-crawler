@@ -13,7 +13,7 @@ A Python-based crawler that automatically extracts vocabulary, example sentences
 
 - **Language:** Python 3
 - **Libraries:** Selenium, BeautifulSoup4, Requests
-- **Output:** JSON / CSV / Audio files
+- **Output:** JSON 
 
 ## ⚙️ Setup
 
