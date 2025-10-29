@@ -1,0 +1,5972 @@
+[
+    {
+        "level": "HSK 4",
+        "character": "寄",
+        "pinyin": "jì",
+        "meaning": "gửi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "应【應】",
+        "pinyin": "yīng",
+        "meaning": "nên, cần phải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "批",
+        "pinyin": "pī",
+        "meaning": "phát, đánh, mài giũa, phê bình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "贴【貼】",
+        "pinyin": "tiē",
+        "meaning": "dán, trợ cấp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "光临【光臨】",
+        "pinyin": "guānglín",
+        "meaning": "quang lâm, ghé thăm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "办事【辦事】",
+        "pinyin": "bàn shì",
+        "meaning": "làm việc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "加入",
+        "pinyin": "jiā rù",
+        "meaning": "thêm, thêm vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "包裹",
+        "pinyin": "bāoguǒ",
+        "meaning": "băng bó, băng bọc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "反映",
+        "pinyin": "fǎnyìng",
+        "meaning": "phản ứng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "回复【迴復】",
+        "pinyin": "huí fù",
+        "meaning": "trả lời, hồi đáp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "复制【復製】",
+        "pinyin": "fùzhì",
+        "meaning": "phục chế, làm lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "征求【徵求】",
+        "pinyin": "zhēngqiú",
+        "meaning": "trưng cầu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "快递【快遞】",
+        "pinyin": "kuài dì",
+        "meaning": "chuyển phát nhanh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "投诉【投訴】",
+        "pinyin": "tóusù",
+        "meaning": "khiếu nại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "招呼",
+        "pinyin": "zhāo hu",
+        "meaning": "chào hỏi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "提供",
+        "pinyin": "tígōng",
+        "meaning": "cung cấp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "提醒",
+        "pinyin": "tíxǐng",
+        "meaning": "nhắc nhở"
+    },
+    {
+        "level": "HSK 4",
+        "character": "申请【申請】",
+        "pinyin": "shēnqǐng",
+        "meaning": "xin, nộp đơn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "登录【登彔】",
+        "pinyin": "dēnglù",
+        "meaning": "đăng ký, ghi danh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "登记【登記】",
+        "pinyin": "dēngjì",
+        "meaning": "check-in, đăng ký"
+    },
+    {
+        "level": "HSK 4",
+        "character": "确认【確認】",
+        "pinyin": "quèrèn",
+        "meaning": "xác nhận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "答案",
+        "pinyin": "dá’àn",
+        "meaning": "đáp án"
+    },
+    {
+        "level": "HSK 4",
+        "character": "转告【轉告】",
+        "pinyin": "zhuǎngào",
+        "meaning": "chuyển lại, chuyển lời"
+    },
+    {
+        "level": "HSK 4",
+        "character": "预订【預訂】",
+        "pinyin": "yùdìng",
+        "meaning": "đặt trước, đặt mua"
+    },
+    {
+        "level": "HSK 4",
+        "character": "遇",
+        "pinyin": "yù",
+        "meaning": "gặp gỡ, gặp mặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "非",
+        "pinyin": "fēi",
+        "meaning": "phi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "万一【萬一】",
+        "pinyin": "wànyī",
+        "meaning": "nhỡ, ngộ nhỡ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "不在乎",
+        "pinyin": "bú zài hū",
+        "meaning": "không quan tâm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "不然",
+        "pinyin": "bùrán",
+        "meaning": "không phải vậy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "不管",
+        "pinyin": "bùguǎn",
+        "meaning": "cho dù, mặc kệ, bất luận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "不要紧【不要緊】",
+        "pinyin": "búyàojǐn",
+        "meaning": "không sao, không hề gì"
+    },
+    {
+        "level": "HSK 4",
+        "character": "假如",
+        "pinyin": "jiǎrú",
+        "meaning": "giả dụ, giả như"
+    },
+    {
+        "level": "HSK 4",
+        "character": "否则【否則】",
+        "pinyin": "fǒuzé",
+        "meaning": "nếu không, bằng không"
+    },
+    {
+        "level": "HSK 4",
+        "character": "哪怕",
+        "pinyin": "nǎpà",
+        "meaning": "cho dù"
+    },
+    {
+        "level": "HSK 4",
+        "character": "忽视【忽視】",
+        "pinyin": "hūshì",
+        "meaning": "phớt lờ, coi nhẹ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "怀疑【懷疑】",
+        "pinyin": "huáiyí",
+        "meaning": "hoài nghi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "或许【或許】",
+        "pinyin": "huòxǔ",
+        "meaning": "có thể, có lẽ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "担心【擔心】",
+        "pinyin": "dānxīn",
+        "meaning": "lo lắng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无所谓【無所謂】",
+        "pinyin": "wúsuǒwèi",
+        "meaning": "không sao"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无论【無論】",
+        "pinyin": "wúlùn",
+        "meaning": "bất luận, cho dù"
+    },
+    {
+        "level": "HSK 4",
+        "character": "是否",
+        "pinyin": "shìfǒu",
+        "meaning": "hay không, phải không"
+    },
+    {
+        "level": "HSK 4",
+        "character": "未必",
+        "pinyin": "wèibì",
+        "meaning": "chưa chắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "没想到【沒想到】",
+        "pinyin": "méi xiǎng dào",
+        "meaning": "không ngờ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "点名【點名】",
+        "pinyin": "diǎn míng",
+        "meaning": "điểm danh, chỉ đích danh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "纷纷【紛紛】",
+        "pinyin": "fēnfēn",
+        "meaning": "ào ào, dồn dập"
+    },
+    {
+        "level": "HSK 4",
+        "character": "误会【誤會】",
+        "pinyin": "wùhuì",
+        "meaning": "hiểu nhầm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "说不定【説不定】",
+        "pinyin": "shuōbudìng",
+        "meaning": "chưa chắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "难免【難免】",
+        "pinyin": "nánmiǎn",
+        "meaning": "khó tránh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "测【測】",
+        "pinyin": "cè",
+        "meaning": "suy đoán, lường, đo đạc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "参考【參考】",
+        "pinyin": "cānkǎo",
+        "meaning": "tham khảo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "填空",
+        "pinyin": "tiánkòng",
+        "meaning": "điền trống"
+    },
+    {
+        "level": "HSK 4",
+        "character": "对比【對比】",
+        "pinyin": "duìbǐ",
+        "meaning": "so sánh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "寻找【尋找】",
+        "pinyin": "xúnzhǎo",
+        "meaning": "tìm, tìm kiếm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "思考",
+        "pinyin": "sīkǎo",
+        "meaning": "suy nghĩ, nghĩ ngợi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "感兴趣【感興趣】",
+        "pinyin": "gǎnxìngqù",
+        "meaning": "có hứng thú"
+    },
+    {
+        "level": "HSK 4",
+        "character": "挑战【挑戰】",
+        "pinyin": "tiǎozhàn",
+        "meaning": "thử thách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "挑选【挑選】",
+        "pinyin": "tiāo xuǎn",
+        "meaning": "chọn lựa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "描写【描寫】",
+        "pinyin": "miáoxiě",
+        "meaning": "miêu tả, mô tả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "检测【檢測】",
+        "pinyin": "jiǎn cè",
+        "meaning": "kiểm tra, đo lường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "测试【測試】",
+        "pinyin": "cè shì",
+        "meaning": "kiểm tra, khảo thí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "疑问【疑問】",
+        "pinyin": "yíwèn",
+        "meaning": "nghi vấn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "研究",
+        "pinyin": "yánjiū",
+        "meaning": "nghiên cứu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "考察",
+        "pinyin": "kǎochá",
+        "meaning": "khảo sát"
+    },
+    {
+        "level": "HSK 4",
+        "character": "考虑【考慮】",
+        "pinyin": "kǎolǜ",
+        "meaning": "suy xét, cân nhắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "试卷【試捲】",
+        "pinyin": "shìjuàn",
+        "meaning": "bài thi, đề thi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "辩论【辯論】",
+        "pinyin": "biànlùn",
+        "meaning": "biện luận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "追求",
+        "pinyin": "zhuīqiú",
+        "meaning": "đuổi theo, chạy theo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "选择【選擇】",
+        "pinyin": "xuǎnzé",
+        "meaning": "lựa chọn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "阅读【閱讀】",
+        "pinyin": "yuèdú",
+        "meaning": "đọc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "面试【麵試】",
+        "pinyin": "miàn shì",
+        "meaning": "phỏng vấn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "预测【預測】",
+        "pinyin": "yù cè",
+        "meaning": "dự đoán, ước đoán"
+    },
+    {
+        "level": "HSK 4",
+        "character": "守",
+        "pinyin": "shǒu",
+        "meaning": "phòng thủ, trông coi, coi giữ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "安",
+        "pinyin": "ān",
+        "meaning": "yên tĩnh, an toàn, an lòng, an bài"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抱",
+        "pinyin": "bào",
+        "meaning": "bế bồng, ôm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "沉",
+        "pinyin": "chén",
+        "meaning": "chìm, lặn, sâu, nén, nặng nề"
+    },
+    {
+        "level": "HSK 4",
+        "character": "稳【穩】",
+        "pinyin": "wěn",
+        "meaning": "ổn, vững"
+    },
+    {
+        "level": "HSK 4",
+        "character": "躺",
+        "pinyin": "tǎng",
+        "meaning": "nằm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "醒",
+        "pinyin": "xǐng",
+        "meaning": "tỉnh, thức giấc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "专心【專心】",
+        "pinyin": "zhuānxīn",
+        "meaning": "chuyên tâm, dốc lòng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "冷静【冷靜】",
+        "pinyin": "lěngjìng",
+        "meaning": "bình tĩnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "呼吸",
+        "pinyin": "hūxī",
+        "meaning": "hô hấp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宁静【甯靜】",
+        "pinyin": "níng jìng",
+        "meaning": "yên tĩnh, tĩnh mịch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "平稳【平穩】",
+        "pinyin": "píng wěn",
+        "meaning": "ổn định"
+    },
+    {
+        "level": "HSK 4",
+        "character": "平静【平靜】",
+        "pinyin": "píngjìng",
+        "meaning": "yên tĩnh, yên bình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "想念【想唸】",
+        "pinyin": "xiǎngniàn",
+        "meaning": "nhớ nhung"
+    },
+    {
+        "level": "HSK 4",
+        "character": "承受",
+        "pinyin": "chéngshòu",
+        "meaning": "chịu đựng, chấp nhận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "放松【放鬆】",
+        "pinyin": "fàngsōng",
+        "meaning": "thả lỏng, thư giãn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "沉默",
+        "pinyin": "chénmò",
+        "meaning": "trầm mặc, trầm lặng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "独自【獨自】",
+        "pinyin": "dú zì",
+        "meaning": "một mình, tự mình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "睡着【睡著】",
+        "pinyin": "shuì zháo",
+        "meaning": "ngủ, ngủ say"
+    },
+    {
+        "level": "HSK 4",
+        "character": "舒适【舒適】",
+        "pinyin": "shūshì",
+        "meaning": "dễ chịu, thoải mái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "轻易【輕易】",
+        "pinyin": "qīngyì",
+        "meaning": "dễ dàng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "轻松【輕鬆】",
+        "pinyin": "qīngsōng",
+        "meaning": "thư giãn, thoải mái, nhẹ nhõm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "默默",
+        "pinyin": "mòmò",
+        "meaning": "lặng lẽ, âm thầm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "冲【衝】",
+        "pinyin": "chōng",
+        "meaning": "xông lên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "切",
+        "pinyin": "qiē",
+        "meaning": "cắt, thái, bổ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "刷",
+        "pinyin": "shuā",
+        "meaning": "bàn chải, cọ rửa; quẹt, quét (thẻ)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "吸",
+        "pinyin": "xī",
+        "meaning": "hút, hít"
+    },
+    {
+        "level": "HSK 4",
+        "character": "填",
+        "pinyin": "tián",
+        "meaning": "điền, lấp, bổ sung"
+    },
+    {
+        "level": "HSK 4",
+        "character": "扫【掃】",
+        "pinyin": "sǎo",
+        "meaning": "quét"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抄",
+        "pinyin": "chāo",
+        "meaning": "sao chép"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抽",
+        "pinyin": "chōu",
+        "meaning": "rút, lấy ra, chiết xuất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "挑",
+        "pinyin": "tiāo",
+        "meaning": "chọn, lựa chọn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "摆【擺】",
+        "pinyin": "bǎi",
+        "meaning": "đặt, bày"
+    },
+    {
+        "level": "HSK 4",
+        "character": "摇【搖】",
+        "pinyin": "yáo",
+        "meaning": "rung, đong đưa, lắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "摸",
+        "pinyin": "mō",
+        "meaning": "mò, sờ, chạm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "擦",
+        "pinyin": "cā",
+        "meaning": "chà, cọ, lau"
+    },
+    {
+        "level": "HSK 4",
+        "character": "晒【曬】",
+        "pinyin": "shài",
+        "meaning": "nắng, phơi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "翻",
+        "pinyin": "fān",
+        "meaning": "lật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "闪【閃】",
+        "pinyin": "shǎn",
+        "meaning": "chớp, nhoáng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "刷子",
+        "pinyin": "shuā zi",
+        "meaning": "bàn chải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "刷牙",
+        "pinyin": "shuāyá",
+        "meaning": "đánh răng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "吸烟【吸煙】",
+        "pinyin": "xī yān",
+        "meaning": "hút thuốc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "吸管",
+        "pinyin": "xī guǎn",
+        "meaning": "ống hút"
+    },
+    {
+        "level": "HSK 4",
+        "character": "打扫【打掃】",
+        "pinyin": "dǎsǎo",
+        "meaning": "dọn dẹp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抽奖【抽獎】",
+        "pinyin": "chōu jiǎng",
+        "meaning": "rút thăm trúng thưởng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抽烟【抽煙】",
+        "pinyin": "chōuyān",
+        "meaning": "hút thuốc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "牙刷",
+        "pinyin": "yá shuā",
+        "meaning": "bài chải đánh răng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "并【併】",
+        "pinyin": "bìng",
+        "meaning": "và, đồng thời"
+    },
+    {
+        "level": "HSK 4",
+        "character": "方",
+        "pinyin": "fāng",
+        "meaning": "phương, vuông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "既",
+        "pinyin": "jì",
+        "meaning": "đã... thì"
+    },
+    {
+        "level": "HSK 4",
+        "character": "曾",
+        "pinyin": "céng",
+        "meaning": "từng, đã"
+    },
+    {
+        "level": "HSK 4",
+        "character": "而",
+        "pinyin": "ér",
+        "meaning": "và, mà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "一再",
+        "pinyin": "yízài",
+        "meaning": "nhiều lần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "两边【兩邊】",
+        "pinyin": "liǎng biān",
+        "meaning": "hai bên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "之一",
+        "pinyin": "zhī yī",
+        "meaning": "một trong những"
+    },
+    {
+        "level": "HSK 4",
+        "character": "之前",
+        "pinyin": "zhī qián",
+        "meaning": "trước, trước khi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "之后【之後】",
+        "pinyin": "zhī hòu",
+        "meaning": "sau, sau khi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "于是【於是】",
+        "pinyin": "yúshì",
+        "meaning": "thế là, thế nên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "从此【從此】",
+        "pinyin": "cóngcǐ",
+        "meaning": "từ đây, từ đó"
+    },
+    {
+        "level": "HSK 4",
+        "character": "以及",
+        "pinyin": "yǐjí",
+        "meaning": "và"
+    },
+    {
+        "level": "HSK 4",
+        "character": "依然",
+        "pinyin": "yīrán",
+        "meaning": "như cũ, y nguyên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "其余【其餘】",
+        "pinyin": "qíyú",
+        "meaning": "còn lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "再三",
+        "pinyin": "zàisān",
+        "meaning": "nhiều lần, hết lần này đến lần khác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "反而",
+        "pinyin": "fǎn’ér",
+        "meaning": "trái lại, ngược lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "如今",
+        "pinyin": "rújīn",
+        "meaning": "đến nay, bây giờ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "总之【總之】",
+        "pinyin": "zǒngzhī",
+        "meaning": "nói chung, tóm lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "既然",
+        "pinyin": "jìrán",
+        "meaning": "đã, nếu đã, nếu như"
+    },
+    {
+        "level": "HSK 4",
+        "character": "最初",
+        "pinyin": "zuìchū",
+        "meaning": "ban đầu, ban sơ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "此外",
+        "pinyin": "cǐwài",
+        "meaning": "ngoài ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "然而",
+        "pinyin": "rán’ér",
+        "meaning": "nhưng, tuy nhiên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "而是",
+        "pinyin": "ér shì",
+        "meaning": "nhưng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "哪",
+        "pinyin": "nǎ",
+        "meaning": "nào, cái nào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "一般来说【一般來説】",
+        "pinyin": "yì bān lái shuō",
+        "meaning": "thông thường mà nói"
+    },
+    {
+        "level": "HSK 4",
+        "character": "似乎",
+        "pinyin": "sìhū",
+        "meaning": "dường như, hình như"
+    },
+    {
+        "level": "HSK 4",
+        "character": "似的",
+        "pinyin": "shìde",
+        "meaning": "giống như, tựa như"
+    },
+    {
+        "level": "HSK 4",
+        "character": "关于【關於】",
+        "pinyin": "guānyú",
+        "meaning": "về , liên quan tới"
+    },
+    {
+        "level": "HSK 4",
+        "character": "几乎【幾乎】",
+        "pinyin": "jīhū",
+        "meaning": "hầu như, gần như"
+    },
+    {
+        "level": "HSK 4",
+        "character": "包含",
+        "pinyin": "bāohán",
+        "meaning": "bao hàm, chứa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "包括",
+        "pinyin": "bāokuò",
+        "meaning": "bao gồm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "即将【即將】",
+        "pinyin": "jíjiāng",
+        "meaning": "sắp sửa, gần, sẽ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "可见【可見】",
+        "pinyin": "kějiàn",
+        "meaning": "có thể thấy, đủ thấy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "含有",
+        "pinyin": "hán yǒu",
+        "meaning": "ngụ ý, hàm ý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "在乎",
+        "pinyin": "zàihu",
+        "meaning": "để ý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "对于【對於】",
+        "pinyin": "duìyú",
+        "meaning": "đối với, về"
+    },
+    {
+        "level": "HSK 4",
+        "character": "承认【承認】",
+        "pinyin": "chéngrèn",
+        "meaning": "thừa nhận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "梦见【夢見】",
+        "pinyin": "mèng jiàn",
+        "meaning": "mơ thấy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "甚至",
+        "pinyin": "shènzhì",
+        "meaning": "thậm chí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "登山",
+        "pinyin": "dēng shān",
+        "meaning": "leo núi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "的确【的確】",
+        "pinyin": "díquè",
+        "meaning": "đích xác, đích thực"
+    },
+    {
+        "level": "HSK 4",
+        "character": "看望",
+        "pinyin": "kànwàng",
+        "meaning": "vấn an, hỏi thăm sức khoẻ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "看来【看來】",
+        "pinyin": "kàn lái",
+        "meaning": "xem ra, xem chừng, có vẻ như"
+    },
+    {
+        "level": "HSK 4",
+        "character": "竟然",
+        "pinyin": "jìngrán",
+        "meaning": "vậy mà, thế mà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "遇到",
+        "pinyin": "yùdào",
+        "meaning": "gặp phải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "附近",
+        "pinyin": "fùjìn",
+        "meaning": "gần, phụ cận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "面临【麵臨】",
+        "pinyin": "miànlín",
+        "meaning": "đối mặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "严【嚴】",
+        "pinyin": "yán",
+        "meaning": "nghiêm, chặt chẽ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "厚",
+        "pinyin": "hòu",
+        "meaning": "dày, độ dày"
+    },
+    {
+        "level": "HSK 4",
+        "character": "极【極】",
+        "pinyin": "jí",
+        "meaning": "đỉnh điểm, cực điểm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "粗",
+        "pinyin": "cū",
+        "meaning": "thô, to, ráp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "细【細】",
+        "pinyin": "xì",
+        "meaning": "nhỏ, mảnh, tinh vi; tinh tế, kỹ càng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "严格【嚴格】",
+        "pinyin": "yángé",
+        "meaning": "nghiêm khắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "严重【嚴重】",
+        "pinyin": "yánzhòng",
+        "meaning": "nghiêm trọng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "出色【齣色】",
+        "pinyin": "chūsè",
+        "meaning": "xuất sắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "坚固【堅固】",
+        "pinyin": "jiāngù",
+        "meaning": "kiên cố"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大方",
+        "pinyin": "dàfang",
+        "meaning": "phóng khoáng, xởi lởi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宝贵【寶貴】",
+        "pinyin": "bǎoguì",
+        "meaning": "quý báu, quý giá"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宽广【寬廣】",
+        "pinyin": "kuān guǎng",
+        "meaning": "rộng, rộng lớn, bao la"
+    },
+    {
+        "level": "HSK 4",
+        "character": "巨大【鉅大】",
+        "pinyin": "jùdà",
+        "meaning": "to lớn, vĩ đại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "智能",
+        "pinyin": "zhìnéng",
+        "meaning": "trí tuệ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "极其【極其】",
+        "pinyin": "jíqí",
+        "meaning": "cực kỳ, vô cùng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "格外",
+        "pinyin": "géwài",
+        "meaning": "đặc biệt, khác thường, cực kỳ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "沉重",
+        "pinyin": "chénzhòng",
+        "meaning": "nặng nề, nặng trĩu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "深厚",
+        "pinyin": "shēn hòu",
+        "meaning": "nồng thắm, thắm thiết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "特殊",
+        "pinyin": "tèshū",
+        "meaning": "đặc biệt, đặc thù"
+    },
+    {
+        "level": "HSK 4",
+        "character": "独特【獨特】",
+        "pinyin": "dútè",
+        "meaning": "đặc biệt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "细致【細緻】",
+        "pinyin": "xìzhì",
+        "meaning": "tỉ mỉ, kỹ lưỡng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "讲究【講究】",
+        "pinyin": "jiǎngjiu",
+        "meaning": "coi trọng, chú ý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "高尚",
+        "pinyin": "gāoshàng",
+        "meaning": "cao thượng, cao cả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "刺",
+        "pinyin": "cì",
+        "meaning": "đâm, chọc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "咸【鹹】",
+        "pinyin": "xián",
+        "meaning": "mặn (vị)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "怪",
+        "pinyin": "guài",
+        "meaning": "kỳ lạ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "暗",
+        "pinyin": "àn",
+        "meaning": "tối tăm, mù mịt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "浅【淺】",
+        "pinyin": "qiǎn",
+        "meaning": "nông, cạn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "浓【濃】",
+        "pinyin": "nóng",
+        "meaning": "đặc, đậm, nồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "淡",
+        "pinyin": "dàn",
+        "meaning": "nhạt, loãng, mỏng, thưa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "湿【濕】",
+        "pinyin": "shī",
+        "meaning": "ẩm, ẩm ướt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "纯【純】",
+        "pinyin": "chún",
+        "meaning": "thuần, tinh khiết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "色",
+        "pinyin": "sè",
+        "meaning": "màu sắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "苦",
+        "pinyin": "kǔ",
+        "meaning": "đắng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "薄",
+        "pinyin": "báo",
+        "meaning": "mỏng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "透",
+        "pinyin": "tòu",
+        "meaning": "xuyên qua, thấm, lộ ra, hiện ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "鲜【鮮】",
+        "pinyin": "xiān",
+        "meaning": "tươi, tươi ngon"
+    },
+    {
+        "level": "HSK 4",
+        "character": "单纯【單純】",
+        "pinyin": "dānchún",
+        "meaning": "đơn thuần, đơn giản"
+    },
+    {
+        "level": "HSK 4",
+        "character": "彻底【徹底】",
+        "pinyin": "chèdǐ",
+        "meaning": "triệt để"
+    },
+    {
+        "level": "HSK 4",
+        "character": "新鲜【新鮮】",
+        "pinyin": "xīnxiān",
+        "meaning": "tươi, tươi ngon"
+    },
+    {
+        "level": "HSK 4",
+        "character": "毫升【毫昇】",
+        "pinyin": "háo shēng",
+        "meaning": "mililit"
+    },
+    {
+        "level": "HSK 4",
+        "character": "清醒",
+        "pinyin": "qīngxǐng",
+        "meaning": "tỉnh táo, minh mẫn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "潮湿【潮濕】",
+        "pinyin": "cháoshī",
+        "meaning": "ẩm ướt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "纯净水【純凈水】",
+        "pinyin": "chún jìng shuǐ",
+        "meaning": "nước tinh khiết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "透明",
+        "pinyin": "tòumíng",
+        "meaning": "minh bạch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "鲜明【鮮明】",
+        "pinyin": "xiānmíng",
+        "meaning": "sáng rõ, rõ nét"
+    },
+    {
+        "level": "HSK 4",
+        "character": "黑暗",
+        "pinyin": "hēi àn",
+        "meaning": "tối tăm, đen tối"
+    },
+    {
+        "level": "HSK 4",
+        "character": "卷【捲】",
+        "pinyin": "juǎn",
+        "meaning": "cuộn, gói, xoắn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "戴",
+        "pinyin": "dài",
+        "meaning": "đội, đeo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "盖【蓋】",
+        "pinyin": "gài",
+        "meaning": "che đậy, phủ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "系【繫】",
+        "pinyin": "jì",
+        "meaning": "thắt, buộc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "袋",
+        "pinyin": "dài",
+        "meaning": "túi, bao, gói, nải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "针【針】",
+        "pinyin": "zhēn",
+        "meaning": "cây kim"
+    },
+    {
+        "level": "HSK 4",
+        "character": "名片",
+        "pinyin": "míngpiàn",
+        "meaning": "danh thiếp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "围巾【圍巾】",
+        "pinyin": "wéijīn",
+        "meaning": "khăng quàng cổ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "图案【圖案】",
+        "pinyin": "tú’àn",
+        "meaning": "hình vẽ, họa tiết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "塑料袋",
+        "pinyin": "sùliàodài",
+        "meaning": "túi nilong"
+    },
+    {
+        "level": "HSK 4",
+        "character": "外套",
+        "pinyin": "wài tào",
+        "meaning": "áo khoác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "家务【傢務】",
+        "pinyin": "jiāwù",
+        "meaning": "việc nhà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "帽子",
+        "pinyin": "màozi",
+        "meaning": "cái mũ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "手套",
+        "pinyin": "shǒutào",
+        "meaning": "găng tay"
+    },
+    {
+        "level": "HSK 4",
+        "character": "手工",
+        "pinyin": "shǒugōng",
+        "meaning": "thủ công"
+    },
+    {
+        "level": "HSK 4",
+        "character": "打针【打針】",
+        "pinyin": "dǎzhēn",
+        "meaning": "tiêm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "毛巾",
+        "pinyin": "máojīn",
+        "meaning": "khăn bông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "毛衣",
+        "pinyin": "máo yī",
+        "meaning": "áo len"
+    },
+    {
+        "level": "HSK 4",
+        "character": "穿上",
+        "pinyin": "chuān shàng",
+        "meaning": "mặc lên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "耳机【耳機】",
+        "pinyin": "ěr jī",
+        "meaning": "tai nghe"
+    },
+    {
+        "level": "HSK 4",
+        "character": "胸部",
+        "pinyin": "xiōng bù",
+        "meaning": "ngực"
+    },
+    {
+        "level": "HSK 4",
+        "character": "脑袋【腦袋】",
+        "pinyin": "nǎodai",
+        "meaning": "bộ não"
+    },
+    {
+        "level": "HSK 4",
+        "character": "袜子【襪子】",
+        "pinyin": "wàzi",
+        "meaning": "đôi tất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "减【減】",
+        "pinyin": "jiǎn",
+        "meaning": "giảm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "却【卻】",
+        "pinyin": "què",
+        "meaning": "lại, nhưng mà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "底",
+        "pinyin": "dǐ",
+        "meaning": "đáy, đế"
+    },
+    {
+        "level": "HSK 4",
+        "character": "弱",
+        "pinyin": "ruò",
+        "meaning": "yếu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "末",
+        "pinyin": "mò",
+        "meaning": "cuối, cuối cùng, đuôi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "落",
+        "pinyin": "luò",
+        "meaning": "rơi, hạ xuống, suy giảm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "降",
+        "pinyin": "jiàng",
+        "meaning": "rơi xuống, rớt, hạ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "首",
+        "pinyin": "shǒu",
+        "meaning": "bài (lượng từ cho bài thơ, bài hát)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "下载【下載】",
+        "pinyin": "xiàzài",
+        "meaning": "tải xuống"
+    },
+    {
+        "level": "HSK 4",
+        "character": "下降",
+        "pinyin": "xià jiàng",
+        "meaning": "giảm, giảm sút"
+    },
+    {
+        "level": "HSK 4",
+        "character": "以内【以內】",
+        "pinyin": "yǐ nèi",
+        "meaning": "trong vòng, trong khoảng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "停下",
+        "pinyin": "tíng xià",
+        "meaning": "dừng lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "减少【減少】",
+        "pinyin": "jiǎnshǎo",
+        "meaning": "giảm bớt, cắt giảm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "渐渐【漸漸】",
+        "pinyin": "jiàn jiàn",
+        "meaning": "dần dần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "相反",
+        "pinyin": "xiāngfǎn",
+        "meaning": "tương phản, ngược lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "缩小【縮小】",
+        "pinyin": "suō xiǎo",
+        "meaning": "thu nhỏ, thu hẹp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "缩短【縮短】",
+        "pinyin": "suōduǎn",
+        "meaning": "rút ngắn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "负担【負擔】",
+        "pinyin": "fùdān",
+        "meaning": "phụ trách, gánh vác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "逐渐【逐漸】",
+        "pinyin": "zhújiàn",
+        "meaning": "dần dần, từng bước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "降价【降價】",
+        "pinyin": "jiàng jià",
+        "meaning": "hạ giá, giảm giá"
+    },
+    {
+        "level": "HSK 4",
+        "character": "降低",
+        "pinyin": "jiàngdī",
+        "meaning": "hạ thấp, giảm bớt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "降温【降溫】",
+        "pinyin": "jiàng wēn",
+        "meaning": "hạ nhiệt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "降落",
+        "pinyin": "jiàngluò",
+        "meaning": "đáp xuống, hạ cánh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "奖【獎】",
+        "pinyin": "jiǎng",
+        "meaning": "giải thưởng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "好",
+        "pinyin": "hào",
+        "meaning": "thích, yêu thích"
+    },
+    {
+        "level": "HSK 4",
+        "character": "才【才/纔】",
+        "pinyin": "cái",
+        "meaning": "(đến lúc đó) mới"
+    },
+    {
+        "level": "HSK 4",
+        "character": "挺",
+        "pinyin": "tǐng",
+        "meaning": "rất, khá là"
+    },
+    {
+        "level": "HSK 4",
+        "character": "赏【賞】",
+        "pinyin": "shǎng",
+        "meaning": "thưởng, khen ngợi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "中奖【中獎】",
+        "pinyin": "zhòng jiǎng",
+        "meaning": "trúng thưởng, trúng giải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "优秀【優秀】",
+        "pinyin": "yōuxiù",
+        "meaning": "xuất sắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "优美【優美】",
+        "pinyin": "yōuměi",
+        "meaning": "tốt đẹp, đẹp đẽ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "优良【優良】",
+        "pinyin": "yōu liáng",
+        "meaning": "tốt đẹp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "充分",
+        "pinyin": "chōngfèn",
+        "meaning": "đầy đủ, chu đáo, dư dật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "光盘【光盤】",
+        "pinyin": "guāngpán",
+        "meaning": "đĩa cứng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "及格",
+        "pinyin": "jígé",
+        "meaning": "đạt yêu cầu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "喜爱【喜愛】",
+        "pinyin": "xǐ ài",
+        "meaning": "yêu thích, ưa chuộng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "圆满【圓滿】",
+        "pinyin": "yuánmǎn",
+        "meaning": "viên mãn, trọn vẹn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "没错【沒錯】",
+        "pinyin": "méi cuò",
+        "meaning": "không sai, đúng rồi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "称赞【稱贊】",
+        "pinyin": "chēngzàn",
+        "meaning": "tán thưởng; khen ngợi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "稳定【穩定】",
+        "pinyin": "wěndìng",
+        "meaning": "ổn định"
+    },
+    {
+        "level": "HSK 4",
+        "character": "符合【符閤】",
+        "pinyin": "fúhé",
+        "meaning": "phù hợp, ăn khớp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "良好",
+        "pinyin": "liánghǎo",
+        "meaning": "tốt, tốt lành"
+    },
+    {
+        "level": "HSK 4",
+        "character": "表扬【錶揚】",
+        "pinyin": "biǎoyáng",
+        "meaning": "tuyên dương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "赞助【贊助】",
+        "pinyin": "zànzhù",
+        "meaning": "tài trợ, đồng ý giúp đỡ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "赞成【贊成】",
+        "pinyin": "zànchéng",
+        "meaning": "đồng ý, tán thành (chủ trương hoặc hành vi người khác)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "赞赏【贊賞】",
+        "pinyin": "zàn shǎng",
+        "meaning": "khen ngợi, tán thưởng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "喂【餵】",
+        "pinyin": "wèi",
+        "meaning": "alo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "圆【圓】",
+        "pinyin": "yuán",
+        "meaning": "tròn, hình tròn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宝【寶】",
+        "pinyin": "bǎo",
+        "meaning": "báu vật, quý báu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "牙",
+        "pinyin": "yá",
+        "meaning": "răng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "瓜",
+        "pinyin": "guā",
+        "meaning": "dưa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "冰箱",
+        "pinyin": "bīngxiāng",
+        "meaning": "tủ lạnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "嘴巴",
+        "pinyin": "zuǐ ba",
+        "meaning": "mồm, miệng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "小吃【小吃/喫】",
+        "pinyin": "xiǎochī",
+        "meaning": "đồ ăn vặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "尾巴",
+        "pinyin": "wěiba",
+        "meaning": "cái đuôi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "巧克力【巧剋力】",
+        "pinyin": "qiǎokèlì",
+        "meaning": "socola"
+    },
+    {
+        "level": "HSK 4",
+        "character": "果实【果實】",
+        "pinyin": "guǒshí",
+        "meaning": "trái cây"
+    },
+    {
+        "level": "HSK 4",
+        "character": "海水",
+        "pinyin": "hǎi shuǐ",
+        "meaning": "nước biển"
+    },
+    {
+        "level": "HSK 4",
+        "character": "海鲜【海鮮】",
+        "pinyin": "hǎixiān",
+        "meaning": "hải sản"
+    },
+    {
+        "level": "HSK 4",
+        "character": "盘子【盤子】",
+        "pinyin": "pánzi",
+        "meaning": "khay, đĩa, mâm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "矿泉水【礦泉水】",
+        "pinyin": "kuàngquánshuǐ",
+        "meaning": "nước khoáng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "箱子",
+        "pinyin": "xiāng zi",
+        "meaning": "cái thùng, cái hộp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "红包【紅包】",
+        "pinyin": "hóng bāo",
+        "meaning": "lì xì"
+    },
+    {
+        "level": "HSK 4",
+        "character": "肚子",
+        "pinyin": "dùzi",
+        "meaning": "bụng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "西瓜",
+        "pinyin": "xīguā",
+        "meaning": "dưa hấu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "酸奶",
+        "pinyin": "suān nǎi",
+        "meaning": "sữa chua"
+    },
+    {
+        "level": "HSK 4",
+        "character": "零食",
+        "pinyin": "língshí",
+        "meaning": "đồ ăn vặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "食堂",
+        "pinyin": "shí táng",
+        "meaning": "nhà ăn, căng tin"
+    },
+    {
+        "level": "HSK 4",
+        "character": "黄瓜【黃瓜】",
+        "pinyin": "huáng guā",
+        "meaning": "dưa chuột, dưa leo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "黄金【黃金】",
+        "pinyin": "huángjīn",
+        "meaning": "vàng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "中介",
+        "pinyin": "zhōngjiè",
+        "meaning": "trung gian"
+    },
+    {
+        "level": "HSK 4",
+        "character": "义务【義務】",
+        "pinyin": "yìwù",
+        "meaning": "nghĩa vụ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "事物",
+        "pinyin": "shìwù",
+        "meaning": "sự vật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "产品【産品】",
+        "pinyin": "chǎnpǐn",
+        "meaning": "sản phẩm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "利息",
+        "pinyin": "lìxī",
+        "meaning": "lợi tức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "合同【閤衕】",
+        "pinyin": "hétong",
+        "meaning": "hợp đồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "品质【品質】",
+        "pinyin": "pǐnzhì",
+        "meaning": "phẩm chất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "唱片",
+        "pinyin": "chàng piàn",
+        "meaning": "đĩa nhạc, đĩa hát"
+    },
+    {
+        "level": "HSK 4",
+        "character": "形容",
+        "pinyin": "xíngróng",
+        "meaning": "hình dung, miêu tả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "性质【性質】",
+        "pinyin": "xìngzhì",
+        "meaning": "tính chất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "担保【擔保】",
+        "pinyin": "dānbǎo",
+        "meaning": "đảm bảo, cam đoan, quả quyết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "数据【數據】",
+        "pinyin": "shùjù",
+        "meaning": "số liệu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "机构【機構】",
+        "pinyin": "jīgòu",
+        "meaning": "cơ cấu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "机遇【機遇】",
+        "pinyin": "jīyù",
+        "meaning": "cơ hội, thời cơ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "权利【權利】",
+        "pinyin": "quánlì",
+        "meaning": "quyền, quyền lợi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "材料",
+        "pinyin": "cáiliào",
+        "meaning": "nguyên vật liệu, nguyên liệu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "标志【標誌】",
+        "pinyin": "biāozhì",
+        "meaning": "ký hiệu, cột mốc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "特征【特徵】",
+        "pinyin": "tèzhēng",
+        "meaning": "đặc trưng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "行业【行業】",
+        "pinyin": "hángyè",
+        "meaning": "ngành nghề, nghề nghiệp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "财产【財産】",
+        "pinyin": "cáichǎn",
+        "meaning": "tài sản"
+    },
+    {
+        "level": "HSK 4",
+        "character": "财富【財富】",
+        "pinyin": "cáifù",
+        "meaning": "của cải, tài nguyên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "资料【資料】",
+        "pinyin": "zīliào",
+        "meaning": "tư liệu, hồ sơ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "身份",
+        "pinyin": "shēnfèn",
+        "meaning": "thân phận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "项目【項目】",
+        "pinyin": "xiàngmù",
+        "meaning": "dự án, hạng mục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "替",
+        "pinyin": "tì",
+        "meaning": "thay, thay thế, vì"
+    },
+    {
+        "level": "HSK 4",
+        "character": "治",
+        "pinyin": "zhì",
+        "meaning": "quản lý, điều trị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "临时【臨時】",
+        "pinyin": "línshí",
+        "meaning": "tạm thời"
+    },
+    {
+        "level": "HSK 4",
+        "character": "代替",
+        "pinyin": "dàitì",
+        "meaning": "thay thế"
+    },
+    {
+        "level": "HSK 4",
+        "character": "修理【脩理】",
+        "pinyin": "xiūlǐ",
+        "meaning": "sửa chữa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "吸收",
+        "pinyin": "xīshōu",
+        "meaning": "hấp thu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "安置",
+        "pinyin": "ānzhì",
+        "meaning": "xếp gọn, bố trí ổn thoả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "延续【延續】",
+        "pinyin": "yánxù",
+        "meaning": "tiếp diễn, tiếp tục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "扩大【擴大】",
+        "pinyin": "kuòdà",
+        "meaning": "mở rộng, tăng thêm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "扩展【擴展】",
+        "pinyin": "kuò zhǎn",
+        "meaning": "mở rộng, mở thêm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "承担【承擔】",
+        "pinyin": "chéngdān",
+        "meaning": "đảm đương, gánh vác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "改善",
+        "pinyin": "gǎishàn",
+        "meaning": "cải thiện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "改正",
+        "pinyin": "gǎizhèng",
+        "meaning": "sửa chữa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "替代",
+        "pinyin": "tì dài",
+        "meaning": "thay thế, thế chỗ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "治疗【治療】",
+        "pinyin": "zhìliáo",
+        "meaning": "chữa bệnh, điều trị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "消化",
+        "pinyin": "xiāohuà",
+        "meaning": "tiêu hóa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "爱护【愛護】",
+        "pinyin": "àihù",
+        "meaning": "bảo vệ, giữ gìn, trân trọng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "疗养【療養】",
+        "pinyin": "liáo yǎng",
+        "meaning": "dưỡng bệnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "研制【研製】",
+        "pinyin": "yán zhì",
+        "meaning": "nghiên cứu chế tạo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "维修【維脩】",
+        "pinyin": "wéixiū",
+        "meaning": "sửa chữa, bảo dưỡng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "维护【維護】",
+        "pinyin": "wéihù",
+        "meaning": "duy trì, bảo vệ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "维持【維持】",
+        "pinyin": "wéichí",
+        "meaning": "duy trì"
+    },
+    {
+        "level": "HSK 4",
+        "character": "缓解【緩解】",
+        "pinyin": "huǎnjiě",
+        "meaning": "làm dịu, làm giảm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "装修【裝脩】",
+        "pinyin": "zhuāngxiū",
+        "meaning": "chỉnh trang, bài trí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "引",
+        "pinyin": "yǐn",
+        "meaning": "dẫn đến, gợi ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "顶【頂】",
+        "pinyin": "dǐng",
+        "meaning": "đỉnh, ngọn, chóp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "事先",
+        "pinyin": "shìxiān",
+        "meaning": "trước, trước đó"
+    },
+    {
+        "level": "HSK 4",
+        "character": "促使",
+        "pinyin": "cùshǐ",
+        "meaning": "thúc giục, giục giã"
+    },
+    {
+        "level": "HSK 4",
+        "character": "促进【促進】",
+        "pinyin": "cùjìn",
+        "meaning": "xúc tiến, đẩy mạnh, thúc đẩy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "养成【養成】",
+        "pinyin": "yǎngchéng",
+        "meaning": "nuôi dưỡng, nuôi dạy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "制订【製訂】",
+        "pinyin": "zhì dìng",
+        "meaning": "quy định, lập ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "发挥【髮揮】",
+        "pinyin": "fāhuī",
+        "meaning": "phát huy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "召开【召開】",
+        "pinyin": "zhàokāi",
+        "meaning": "mở, tổ chức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "吸引",
+        "pinyin": "xīyǐn",
+        "meaning": "thu hút, hấp dẫn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "培养【培養】",
+        "pinyin": "péiyǎng",
+        "meaning": "bồi dưỡng, trau dồi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "培育",
+        "pinyin": "péiyù",
+        "meaning": "đào tạo, bồi dưỡng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "培训【培訓】",
+        "pinyin": "péixùn",
+        "meaning": "tập luyện, đào tạo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "培训班【培訓班】",
+        "pinyin": "péi xùn bān",
+        "meaning": "lớp đào tạo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "导致【導緻】",
+        "pinyin": "dǎozhì",
+        "meaning": "dẫn đến"
+    },
+    {
+        "level": "HSK 4",
+        "character": "引导【引導】",
+        "pinyin": "yǐndǎo",
+        "meaning": "hướng dẫn, dẫn dắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "引起",
+        "pinyin": "yǐnqǐ",
+        "meaning": "gây nên, dẫn tới"
+    },
+    {
+        "level": "HSK 4",
+        "character": "引进【引進】",
+        "pinyin": "yǐn jìn",
+        "meaning": "tiến cử, giới thiệu; nhập về"
+    },
+    {
+        "level": "HSK 4",
+        "character": "担任【擔任】",
+        "pinyin": "dānrèn",
+        "meaning": "đảm nhận, đảm đương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "演讲【演講】",
+        "pinyin": "yǎnjiǎng",
+        "meaning": "diễn thuyết, thuyết trình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "率先",
+        "pinyin": "shuài xiān",
+        "meaning": "dẫn đầu, tiên phong"
+    },
+    {
+        "level": "HSK 4",
+        "character": "讲座【講座】",
+        "pinyin": "jiǎngzuò",
+        "meaning": "thuyết trình, báo cáo, toạ đàm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "说服【説服】",
+        "pinyin": "shuōfú",
+        "meaning": "thuyết phục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "伞【傘】",
+        "pinyin": "sǎn",
+        "meaning": "cái ô"
+    },
+    {
+        "level": "HSK 4",
+        "character": "密",
+        "pinyin": "mì",
+        "meaning": "dày, chặt chẽ, gắn bó"
+    },
+    {
+        "level": "HSK 4",
+        "character": "一律",
+        "pinyin": "yílǜ",
+        "meaning": "giống nhau, như nhau"
+    },
+    {
+        "level": "HSK 4",
+        "character": "一致【一緻】",
+        "pinyin": "yízhì",
+        "meaning": "đồng nhất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "亲密【親密】",
+        "pinyin": "qīnmì",
+        "meaning": "thân thiết, thân mật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "亲爱【親愛】",
+        "pinyin": "qīn’ài",
+        "meaning": "thân mến, thân yêu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "保守",
+        "pinyin": "bǎoshǒu",
+        "meaning": "tuân thủ, bảo thủ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "保密",
+        "pinyin": "bǎomì",
+        "meaning": "bảo mật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "号码【號碼】",
+        "pinyin": "hàomǎ",
+        "meaning": "số, số thứ tự, mã"
+    },
+    {
+        "level": "HSK 4",
+        "character": "好友",
+        "pinyin": "hǎo yǒu",
+        "meaning": "bạn thân, bạn chí cốt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "字母",
+        "pinyin": "zìmǔ",
+        "meaning": "chữ cái, chữ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "密切",
+        "pinyin": "mìqiè",
+        "meaning": "mật thiết, gắn bó chặt chẽ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "密码【密碼】",
+        "pinyin": "mìmǎ",
+        "meaning": "mật mã"
+    },
+    {
+        "level": "HSK 4",
+        "character": "括号【括號】",
+        "pinyin": "kuò hào",
+        "meaning": "dấu móc, dấu ngoặc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "暗示",
+        "pinyin": "ànshì",
+        "meaning": "ám hiệu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "神秘【神秘/祕】",
+        "pinyin": "shénmì",
+        "meaning": "bí ẩn, huyền bí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "秘书【秘/祕書】",
+        "pinyin": "mìshū",
+        "meaning": "thư ký"
+    },
+    {
+        "level": "HSK 4",
+        "character": "秘密【秘/祕密】",
+        "pinyin": "mìmì",
+        "meaning": "bí mật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "符号【符號】",
+        "pinyin": "fúhào",
+        "meaning": "biểu tượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "紧密【緊密】",
+        "pinyin": "jǐn mì",
+        "meaning": "chặt chẽ, kín mít, dày đặc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "细节【細節】",
+        "pinyin": "xìjié",
+        "meaning": "tình tiết, chi tiết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "距离【距離】",
+        "pinyin": "jùlí",
+        "meaning": "cách, khoảng cách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "遗传【遺傳】",
+        "pinyin": "yíchuán",
+        "meaning": "di chuyền"
+    },
+    {
+        "level": "HSK 4",
+        "character": "顺序【順序】",
+        "pinyin": "shùnxù",
+        "meaning": "trật tự, thứ tự"
+    },
+    {
+        "level": "HSK 4",
+        "character": "倍",
+        "pinyin": "bèi",
+        "meaning": "lần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宽【寬】",
+        "pinyin": "kuān",
+        "meaning": "rộng, bao quát"
+    },
+    {
+        "level": "HSK 4",
+        "character": "尺",
+        "pinyin": "chǐ",
+        "meaning": "cái thước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "矮",
+        "pinyin": "ǎi",
+        "meaning": "thấp, lùn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "肥",
+        "pinyin": "féi",
+        "meaning": "béo, phì nhiêu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "腰",
+        "pinyin": "yāo",
+        "meaning": "lưng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "量",
+        "pinyin": "liáng",
+        "meaning": "đo lường, đo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "体检【體檢】",
+        "pinyin": "tǐ jiǎn",
+        "meaning": "kiểm tra sức khỏe"
+    },
+    {
+        "level": "HSK 4",
+        "character": "体重【體重】",
+        "pinyin": "tǐ zhòng",
+        "meaning": "cân nặng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "健身",
+        "pinyin": "jiànshēn",
+        "meaning": "tập thể dục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "减肥【減肥】",
+        "pinyin": "jiǎnféi",
+        "meaning": "giảm cân"
+    },
+    {
+        "level": "HSK 4",
+        "character": "力气【力氣】",
+        "pinyin": "lìqi",
+        "meaning": "sức lực, hơi sức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "厘米【釐米】",
+        "pinyin": "límǐ",
+        "meaning": "cen-ti-mét"
+    },
+    {
+        "level": "HSK 4",
+        "character": "含量",
+        "pinyin": "hán liàng",
+        "meaning": "hàm lượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "尺子",
+        "pinyin": "chǐzi",
+        "meaning": "thước đo, thước kẻ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "尺寸",
+        "pinyin": "chǐ cùn",
+        "meaning": "kích thước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "毫米",
+        "pinyin": "háomǐ",
+        "meaning": "milimet"
+    },
+    {
+        "level": "HSK 4",
+        "character": "测量【測量】",
+        "pinyin": "cèliáng",
+        "meaning": "đo đạc, đo lường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "矮小",
+        "pinyin": "ǎi xiǎo",
+        "meaning": "thấp bé, còi cọc, loắt choắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "规模【規模】",
+        "pinyin": "guīmó",
+        "meaning": "quy mô"
+    },
+    {
+        "level": "HSK 4",
+        "character": "质量【質量】",
+        "pinyin": "zhìliàng",
+        "meaning": "chất lượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "身材",
+        "pinyin": "shēncái",
+        "meaning": "vóc dáng, dáng người"
+    },
+    {
+        "level": "HSK 4",
+        "character": "身高",
+        "pinyin": "shēn gāo",
+        "meaning": "chiều cao"
+    },
+    {
+        "level": "HSK 4",
+        "character": "重量",
+        "pinyin": "zhòngliàng",
+        "meaning": "trọng lượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "体操【體操】",
+        "pinyin": "tǐ cāo",
+        "meaning": "thể thao"
+    },
+    {
+        "level": "HSK 4",
+        "character": "作为【作為】",
+        "pinyin": "zuòwéi",
+        "meaning": "với tư cách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "作出【作齣】",
+        "pinyin": "zuò chū",
+        "meaning": "làm ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "具备【具備】",
+        "pinyin": "jùbèi",
+        "meaning": "có, đầy đủ, có sẵn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "出席【齣席】",
+        "pinyin": "chūxí",
+        "meaning": "dự họp, có mặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "原则【原則】",
+        "pinyin": "yuánzé",
+        "meaning": "nguyên tắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "参与【參與】",
+        "pinyin": "cānyù",
+        "meaning": "tham dự, tham gia"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大会【大會】",
+        "pinyin": "dà huì",
+        "meaning": "đại hội"
+    },
+    {
+        "level": "HSK 4",
+        "character": "实施【實施】",
+        "pinyin": "shíshī",
+        "meaning": "thực thi, thi hành"
+    },
+    {
+        "level": "HSK 4",
+        "character": "技巧",
+        "pinyin": "jìqiǎo",
+        "meaning": "kỹ năng, mẹo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "措施",
+        "pinyin": "cuòshī",
+        "meaning": "biện pháp, giải pháp, phương sách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "操作",
+        "pinyin": "cāozuò",
+        "meaning": "thao tác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "效率",
+        "pinyin": "xiàolǜ",
+        "meaning": "hiệu suất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "方案",
+        "pinyin": "fāng’àn",
+        "meaning": "phương án"
+    },
+    {
+        "level": "HSK 4",
+        "character": "方针【方針】",
+        "pinyin": "fāngzhēn",
+        "meaning": "phương châm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "根据【根據】",
+        "pinyin": "gēnjù",
+        "meaning": "căn cứ, dựa vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "用途",
+        "pinyin": "yòngtú",
+        "meaning": "công dụng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "程序",
+        "pinyin": "chéngxù",
+        "meaning": "trình tự"
+    },
+    {
+        "level": "HSK 4",
+        "character": "纪律【紀律】",
+        "pinyin": "jìlǜ",
+        "meaning": "kỷ luật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "规则【規則】",
+        "pinyin": "guīzé",
+        "meaning": "quy tắc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "规律【規律】",
+        "pinyin": "guīlǜ",
+        "meaning": "quy luật, luật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "运用【運用】",
+        "pinyin": "yùnyòng",
+        "meaning": "vận dụng, áp dụng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "针对【針對】",
+        "pinyin": "zhēnduì",
+        "meaning": "đối với, nhằm vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "锻炼【鍛煉】",
+        "pinyin": "duànliàn",
+        "meaning": "tập luyện, rẻn luyện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "归【歸】",
+        "pinyin": "guī",
+        "meaning": "trở về"
+    },
+    {
+        "level": "HSK 4",
+        "character": "支",
+        "pinyin": "zhī",
+        "meaning": "đội, bản (lượng từ)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "汇【匯】",
+        "pinyin": "huì",
+        "meaning": "hợp thành, hội tụ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "聚",
+        "pinyin": "jù",
+        "meaning": "tụ tập, tụ họp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "交换【交換】",
+        "pinyin": "jiāohuàn",
+        "meaning": "trao đổi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "供应【供應】",
+        "pinyin": "gōng yìng",
+        "meaning": "cung ứng, cung cấp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "出口【齣口】",
+        "pinyin": "chū kǒu",
+        "meaning": "lối ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "口袋",
+        "pinyin": "kǒu dài",
+        "meaning": "túi áo, túi quần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "口语【口語】",
+        "pinyin": "kǒu yǔ",
+        "meaning": "khẩu ngữ, văn nói"
+    },
+    {
+        "level": "HSK 4",
+        "character": "含义【含義】",
+        "pinyin": "hányì",
+        "meaning": "hàm ý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "外汇【外匯】",
+        "pinyin": "wài huì",
+        "meaning": "ngoại hối, ngoại tệ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "投入",
+        "pinyin": "tóurù",
+        "meaning": "đưa vào, đi vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "投资【投資】",
+        "pinyin": "tóuzī",
+        "meaning": "đầu tư"
+    },
+    {
+        "level": "HSK 4",
+        "character": "来源【來源】",
+        "pinyin": "láiyuán",
+        "meaning": "nguồn gốc, xuất xứ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "汇报【匯報】",
+        "pinyin": "huìbào",
+        "meaning": "báo cáo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "汇率【匯率】",
+        "pinyin": "huìlǜ",
+        "meaning": "tỉ giá hối đoái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "电源【電源】",
+        "pinyin": "diànyuán",
+        "meaning": "nguồn điện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "美金",
+        "pinyin": "měi jīn",
+        "meaning": "đô la Mỹ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "翻译【翻譯】",
+        "pinyin": "fānyì",
+        "meaning": "phiên dịch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "词汇【詞匯】",
+        "pinyin": "cíhuì",
+        "meaning": "từ vựng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "资源【資源】",
+        "pinyin": "zīyuán",
+        "meaning": "tài nguyên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "进口【進口】",
+        "pinyin": "jìnkǒu",
+        "meaning": "nhập khẩu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "集合【集閤】",
+        "pinyin": "jíhé",
+        "meaning": "tập hợp, tụ tập"
+    },
+    {
+        "level": "HSK 4",
+        "character": "关【關】",
+        "pinyin": "guān",
+        "meaning": "Đóng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "别【別】",
+        "pinyin": "bié",
+        "meaning": "Đừng, không được"
+    },
+    {
+        "level": "HSK 4",
+        "character": "反",
+        "pinyin": "fǎn",
+        "meaning": "ngược, trái, trở, lật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "圈",
+        "pinyin": "quān",
+        "meaning": "vòng tròn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "堵",
+        "pinyin": "dǔ",
+        "meaning": "lấp kín, chắn, vít"
+    },
+    {
+        "level": "HSK 4",
+        "character": "散",
+        "pinyin": "sàn",
+        "meaning": "tỏa ra, lan ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "脱【脫】",
+        "pinyin": "tuō",
+        "meaning": "cởi, tháo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "避",
+        "pinyin": "bì",
+        "meaning": "trốn tránh, phòng ngừa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "隔",
+        "pinyin": "gé",
+        "meaning": "ngăn, ngăn cách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "关闭【關閉】",
+        "pinyin": "guānbì",
+        "meaning": "đóng cửa, khép kín"
+    },
+    {
+        "level": "HSK 4",
+        "character": "分散",
+        "pinyin": "fēnsàn",
+        "meaning": "phân tán"
+    },
+    {
+        "level": "HSK 4",
+        "character": "单独【單獨】",
+        "pinyin": "dāndú",
+        "meaning": "đơn độc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "固定",
+        "pinyin": "gùdìng",
+        "meaning": "cố định"
+    },
+    {
+        "level": "HSK 4",
+        "character": "对付【對付】",
+        "pinyin": "duìfu",
+        "meaning": "đối phó"
+    },
+    {
+        "level": "HSK 4",
+        "character": "封闭【封閉】",
+        "pinyin": "fēngbì",
+        "meaning": "đóng kín, niêm phong"
+    },
+    {
+        "level": "HSK 4",
+        "character": "拉开【拉開】",
+        "pinyin": "lā kāi",
+        "meaning": "kéo, mở ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "摆脱【擺脫】",
+        "pinyin": "bǎituō",
+        "meaning": "thoát khỏi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "收回【收迴】",
+        "pinyin": "shōu huí",
+        "meaning": "thu hồi, lấy về"
+    },
+    {
+        "level": "HSK 4",
+        "character": "禁止",
+        "pinyin": "jìnzhǐ",
+        "meaning": "cấm đoán, ngăn chặn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "节省【節省】",
+        "pinyin": "jiéshěng",
+        "meaning": "tiết kiệm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "避免",
+        "pinyin": "bìmiǎn",
+        "meaning": "tránh, ngăn ngừa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "阻止",
+        "pinyin": "zǔzhǐ",
+        "meaning": "ngăn cản, ngăn trở"
+    },
+    {
+        "level": "HSK 4",
+        "character": "限制【限製】",
+        "pinyin": "xiànzhì",
+        "meaning": "hạn chế, giới hạn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "隔开【隔開】",
+        "pinyin": "gé kāi",
+        "meaning": "tách ra, ngăn ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "付出【付齣】",
+        "pinyin": "fù chū",
+        "meaning": "trả giá, đánh đổi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "依靠",
+        "pinyin": "yīkào",
+        "meaning": "dựa vào, nhờ, nương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "前途",
+        "pinyin": "qiántú",
+        "meaning": "tiền đồ, tương lai"
+    },
+    {
+        "level": "HSK 4",
+        "character": "勇敢",
+        "pinyin": "yǒnggǎn",
+        "meaning": "dũng cảm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "勇气【勇氣】",
+        "pinyin": "yǒngqì",
+        "meaning": "dũng khí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "同情【衕情】",
+        "pinyin": "tóngqíng",
+        "meaning": "đồng tình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "善良",
+        "pinyin": "shànliáng",
+        "meaning": "lương thiện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "奋斗【奮鬥】",
+        "pinyin": "fèndòu",
+        "meaning": "phấn đấu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "微笑",
+        "pinyin": "wēixiào",
+        "meaning": "cười"
+    },
+    {
+        "level": "HSK 4",
+        "character": "怀念【懷唸】",
+        "pinyin": "huáiniàn",
+        "meaning": "hoài niệm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "智力",
+        "pinyin": "zhìlì",
+        "meaning": "trí lực, trí khôn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "梦想【夢想】",
+        "pinyin": "mèngxiǎng",
+        "meaning": "ước mơ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "热心【熱心】",
+        "pinyin": "rèxīn",
+        "meaning": "nhiệt tình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "爱国【愛國】",
+        "pinyin": "ài guó",
+        "meaning": "yêu nước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "独立【獨立】",
+        "pinyin": "dúlì",
+        "meaning": "độc lập"
+    },
+    {
+        "level": "HSK 4",
+        "character": "祝福",
+        "pinyin": "zhùfú",
+        "meaning": "chúc phúc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "精力",
+        "pinyin": "jīnglì",
+        "meaning": "tinh lực (tinh thần và thể lực)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "老实【老實】",
+        "pinyin": "lǎoshi",
+        "meaning": "trung thực, thật thà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "能干【能幹】",
+        "pinyin": "nénggàn",
+        "meaning": "tài giỏi, giỏi giang"
+    },
+    {
+        "level": "HSK 4",
+        "character": "自信",
+        "pinyin": "zìxìn",
+        "meaning": "tự tin"
+    },
+    {
+        "level": "HSK 4",
+        "character": "诚信【誠信】",
+        "pinyin": "chéng xìn",
+        "meaning": "thanh liêm, uy tín"
+    },
+    {
+        "level": "HSK 4",
+        "character": "诚实【誠實】",
+        "pinyin": "chéngshí",
+        "meaning": "thành thật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "运气【運氣】",
+        "pinyin": "yùnqi",
+        "meaning": "vận khí, vận may"
+    },
+    {
+        "level": "HSK 4",
+        "character": "采访【採訪】",
+        "pinyin": "cǎifǎng",
+        "meaning": "phỏng vấn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "呀",
+        "pinyin": "ya",
+        "meaning": "a, ô, úi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "潮",
+        "pinyin": "cháo",
+        "meaning": "ẩm ướt, thuỷ triều"
+    },
+    {
+        "level": "HSK 4",
+        "character": "闹【鬧】",
+        "pinyin": "nào",
+        "meaning": "ồn ào, ầm ĩ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "乐趣【樂趣】",
+        "pinyin": "lèqù",
+        "meaning": "niềm vui, hứng thú"
+    },
+    {
+        "level": "HSK 4",
+        "character": "五颜六色【五顏六色】",
+        "pinyin": "wǔ yán liù sè",
+        "meaning": "rực rỡ sắc màu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "兴奋【興奮】",
+        "pinyin": "xīngfèn",
+        "meaning": "phấn khởi, hăng hái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "兴趣【興趣】",
+        "pinyin": "xìng qù",
+        "meaning": "hứng thú"
+    },
+    {
+        "level": "HSK 4",
+        "character": "刺激",
+        "pinyin": "cìjī",
+        "meaning": "kích thích"
+    },
+    {
+        "level": "HSK 4",
+        "character": "吃惊【吃/喫驚】",
+        "pinyin": "chījīng",
+        "meaning": "bất ngờ, ngạc nhiên, giật mình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "味儿【味兒】",
+        "pinyin": "wèir",
+        "meaning": "mùi, vị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "得意",
+        "pinyin": "déyì",
+        "meaning": "đắc ý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "有劲儿【有勁兒】",
+        "pinyin": "yǒu jìnr",
+        "meaning": "có sức khỏe"
+    },
+    {
+        "level": "HSK 4",
+        "character": "有趣",
+        "pinyin": "yǒuqù",
+        "meaning": "thú vị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "潮流",
+        "pinyin": "cháoliú",
+        "meaning": "trào lưu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "激动【激動】",
+        "pinyin": "jīdòng",
+        "meaning": "kích động"
+    },
+    {
+        "level": "HSK 4",
+        "character": "激烈",
+        "pinyin": "jīliè",
+        "meaning": "kịch liệt, quyết liệt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "热闹【熱鬧】",
+        "pinyin": "rènao",
+        "meaning": "náo nhiệt, tấp nập"
+    },
+    {
+        "level": "HSK 4",
+        "character": "痛快",
+        "pinyin": "tòngkuài",
+        "meaning": "vui vẻ, thoải mái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "聚会【聚會】",
+        "pinyin": "jùhuì",
+        "meaning": "tụ họp, gặp gỡ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "表情【錶情】",
+        "pinyin": "biǎoqíng",
+        "meaning": "biểu cảm, vẻ mặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "调皮【調皮】",
+        "pinyin": "tiáopí",
+        "meaning": "nghịch ngợm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "趋势【趨勢】",
+        "pinyin": "qūshì",
+        "meaning": "xu thế, xu hướng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "风俗【風俗】",
+        "pinyin": "fēngsú",
+        "meaning": "phong tục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "高潮",
+        "pinyin": "gāocháo",
+        "meaning": "cao trào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "单【單】",
+        "pinyin": "dān",
+        "meaning": "đơn, độc, lẻ, một"
+    },
+    {
+        "level": "HSK 4",
+        "character": "啊",
+        "pinyin": "a",
+        "meaning": "a, chà, à"
+    },
+    {
+        "level": "HSK 4",
+        "character": "折【摺】",
+        "pinyin": "zhé",
+        "meaning": "gãy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "要",
+        "pinyin": "yào",
+        "meaning": "Muốn, cần, phải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "货【貨】",
+        "pinyin": "huò",
+        "meaning": "hàng hoá, tiền tệ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "逛",
+        "pinyin": "guàng",
+        "meaning": "đi dạo, dạo chơi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "上门【上門】",
+        "pinyin": "shàng mén",
+        "meaning": "đến cửa, đến chơi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "促销【促銷】",
+        "pinyin": "cù xiāo",
+        "meaning": "khuyến mãi, quảng cáo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "免费【免費】",
+        "pinyin": "miǎnfèi",
+        "meaning": "miễn phí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "出售【齣售】",
+        "pinyin": "chū shòu",
+        "meaning": "bán, bán ra"
+    },
+    {
+        "level": "HSK 4",
+        "character": "发票【髮票】",
+        "pinyin": "fāpiào",
+        "meaning": "hoá đơn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "售货员【售貨員】",
+        "pinyin": "shòuhuòyuán",
+        "meaning": "người bán hàng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "商务【商務】",
+        "pinyin": "shāngwù",
+        "meaning": "thương mại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "套餐",
+        "pinyin": "tào cān",
+        "meaning": "combo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "市区【市區】",
+        "pinyin": "shì qū",
+        "meaning": "khu vực thành thị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "打折【打摺】",
+        "pinyin": "dǎzhé",
+        "meaning": "giảm giá"
+    },
+    {
+        "level": "HSK 4",
+        "character": "推销【推銷】",
+        "pinyin": "tuīxiāo",
+        "meaning": "bán hàng, kinh doanh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "特价【特價】",
+        "pinyin": "tè jià",
+        "meaning": "giá đặc biệt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "百货【百貨】",
+        "pinyin": "bǎi huò",
+        "meaning": "bách hoá"
+    },
+    {
+        "level": "HSK 4",
+        "character": "营业【營業】",
+        "pinyin": "yíngyè",
+        "meaning": "kinh doanh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "购买【購買】",
+        "pinyin": "gòu mǎi",
+        "meaning": "mua sắm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "购物【購物】",
+        "pinyin": "gòuwù",
+        "meaning": "mua sắm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "销售【銷售】",
+        "pinyin": "xiāoshòu",
+        "meaning": "bán hàng, kinh doanh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "高价【高價】",
+        "pinyin": "gāo jià",
+        "meaning": "đắt, giá cao"
+    },
+    {
+        "level": "HSK 4",
+        "character": "列",
+        "pinyin": "liè",
+        "meaning": "xếp vào, đưa vào, liệt vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "处【處】",
+        "pinyin": "chǔ",
+        "meaning": "ở, cư trú, ngụ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "位于【位於】",
+        "pinyin": "wèiyú",
+        "meaning": "nằm ở"
+    },
+    {
+        "level": "HSK 4",
+        "character": "位置",
+        "pinyin": "wèizhì",
+        "meaning": "vị trí, chỗ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "分布【分佈】",
+        "pinyin": "fēnbù",
+        "meaning": "phân bố"
+    },
+    {
+        "level": "HSK 4",
+        "character": "列为【列為】",
+        "pinyin": "liè wéi",
+        "meaning": "được phân loại là"
+    },
+    {
+        "level": "HSK 4",
+        "character": "列入",
+        "pinyin": "liè rù",
+        "meaning": "đưa vào, được liệt vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "在于【在於】",
+        "pinyin": "zàiyú",
+        "meaning": "ở chỗ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "地位",
+        "pinyin": "dìwèi",
+        "meaning": "địa vị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "地址",
+        "pinyin": "dìzhǐ",
+        "meaning": "địa chỉ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "地方",
+        "pinyin": "dìfāng",
+        "meaning": "địa phương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "处于【處於】",
+        "pinyin": "chǔ yú",
+        "meaning": "ở, nằm ở"
+    },
+    {
+        "level": "HSK 4",
+        "character": "布置【佈置】",
+        "pinyin": "bùzhì",
+        "meaning": "bố trí, sắp xếp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "排列",
+        "pinyin": "páiliè",
+        "meaning": "sắp xếp, xếp hạng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "描述",
+        "pinyin": "miáo shù",
+        "meaning": "miêu tả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "构成【構成】",
+        "pinyin": "gòuchéng",
+        "meaning": "cấu thành, tạo thành"
+    },
+    {
+        "level": "HSK 4",
+        "character": "构造【構造】",
+        "pinyin": "gòu zào",
+        "meaning": "cấu tạo, cấu trúc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "结构【結構】",
+        "pinyin": "jiégòu",
+        "meaning": "kết cấu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "网址【網址】",
+        "pinyin": "wǎng zhǐ",
+        "meaning": "địa chỉ website"
+    },
+    {
+        "level": "HSK 4",
+        "character": "装置【裝置】",
+        "pinyin": "zhuāng zhì",
+        "meaning": "lắp đặt, lắp ráp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "解释【解釋】",
+        "pinyin": "jiěshì",
+        "meaning": "giải thích"
+    },
+    {
+        "level": "HSK 4",
+        "character": "设施【設施】",
+        "pinyin": "shèshī",
+        "meaning": "cơ sở, phương tiện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "设置【設置】",
+        "pinyin": "shèzhì",
+        "meaning": "lắp đặt, cài đặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "酒吧",
+        "pinyin": "jiǔbā",
+        "meaning": "quán bar"
+    },
+    {
+        "level": "HSK 4",
+        "character": "县【縣】",
+        "pinyin": "xiàn",
+        "meaning": "huyện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "官",
+        "pinyin": "guān",
+        "meaning": "quan, nhân viên nhà nước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "法",
+        "pinyin": "fǎ",
+        "meaning": "pháp luật, biện pháp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "主席",
+        "pinyin": "zhǔxí",
+        "meaning": "chủ tịch, người chủ trì hội nghị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "企业【企業】",
+        "pinyin": "qǐyè",
+        "meaning": "doanh nghiệp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "医疗【醫療】",
+        "pinyin": "yī liáo",
+        "meaning": "chữa bệnh, điều trị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "外交官",
+        "pinyin": "wài jiāo guān",
+        "meaning": "nhà ngoại giao"
+    },
+    {
+        "level": "HSK 4",
+        "character": "导游【導遊】",
+        "pinyin": "dǎoyóu",
+        "meaning": "hướng dn du lịch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "居住",
+        "pinyin": "jūzhù",
+        "meaning": "cư trú, sống ở"
+    },
+    {
+        "level": "HSK 4",
+        "character": "居民",
+        "pinyin": "jūmín",
+        "meaning": "cư dân"
+    },
+    {
+        "level": "HSK 4",
+        "character": "幼儿园【幼兒園】",
+        "pinyin": "yòu’éryuán",
+        "meaning": "nhà trẻ, vườn trẻ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "律师【律師】",
+        "pinyin": "lǜshī",
+        "meaning": "luật sư"
+    },
+    {
+        "level": "HSK 4",
+        "character": "总理【總理】",
+        "pinyin": "zǒnglǐ",
+        "meaning": "thủ tướng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "总统【總統】",
+        "pinyin": "zǒngtǒng",
+        "meaning": "tổng thống"
+    },
+    {
+        "level": "HSK 4",
+        "character": "政府",
+        "pinyin": "zhèngfǔ",
+        "meaning": "chính phủ, chính quyền"
+    },
+    {
+        "level": "HSK 4",
+        "character": "政治",
+        "pinyin": "zhèngzhì",
+        "meaning": "chính trị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "法官",
+        "pinyin": "fǎ guān",
+        "meaning": "quan toà, thẩm phán"
+    },
+    {
+        "level": "HSK 4",
+        "character": "法律",
+        "pinyin": "fǎlǜ",
+        "meaning": "pháp luật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "法院",
+        "pinyin": "fǎyuàn",
+        "meaning": "pháp viện, toà án"
+    },
+    {
+        "level": "HSK 4",
+        "character": "移民",
+        "pinyin": "yímín",
+        "meaning": "di dân, di cư"
+    },
+    {
+        "level": "HSK 4",
+        "character": "航空",
+        "pinyin": "hángkōng",
+        "meaning": "hàng không"
+    },
+    {
+        "level": "HSK 4",
+        "character": "街道",
+        "pinyin": "jiēdào",
+        "meaning": "con đường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "邮局【郵侷】",
+        "pinyin": "yóujú",
+        "meaning": "bưu điện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "下个月【下個月】",
+        "pinyin": "xià gè yuè",
+        "meaning": "tháng sau, sang tháng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "之间【之間】",
+        "pinyin": "zhī jiān",
+        "meaning": "giữa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "准时【準時】",
+        "pinyin": "zhǔnshí",
+        "meaning": "đúng giờ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "加班",
+        "pinyin": "jiābān",
+        "meaning": "tăng ca"
+    },
+    {
+        "level": "HSK 4",
+        "character": "后头【後頭】",
+        "pinyin": "hòu tou",
+        "meaning": "phía sau, mặt sau"
+    },
+    {
+        "level": "HSK 4",
+        "character": "延期",
+        "pinyin": "yánqī",
+        "meaning": "gia hạn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "延长【延長】",
+        "pinyin": "yáncháng",
+        "meaning": "kéo dài, chạy dài"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抄写【抄寫】",
+        "pinyin": "chāo xiě",
+        "meaning": "sao chép, copy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "按时【按時】",
+        "pinyin": "ànshí",
+        "meaning": "đúng giờ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "推迟【推遲】",
+        "pinyin": "tuīchí",
+        "meaning": "chậm lại, lùi lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无限【無限】",
+        "pinyin": "wú xiàn",
+        "meaning": "không giới hạn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "晚点【晚點】",
+        "pinyin": "wǎn diǎn",
+        "meaning": "trễ giờ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "有限",
+        "pinyin": "yǒu xiàn",
+        "meaning": "có hạn, hữu hạn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "期中",
+        "pinyin": "qī zhōng",
+        "meaning": "giữa kỳ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "期待",
+        "pinyin": "qīdài",
+        "meaning": "kỳ vọng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "期间【期間】",
+        "pinyin": "qījiān",
+        "meaning": "thời gian, quá trình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "期限",
+        "pinyin": "qīxiàn",
+        "meaning": "kỳ hạn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "未来【未來】",
+        "pinyin": "wèilái",
+        "meaning": "tương tại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "来不及【來不及】",
+        "pinyin": "láibují",
+        "meaning": "không kịp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "来得及【來得及】",
+        "pinyin": "láidejí",
+        "meaning": "kịp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "离不开【離不開】",
+        "pinyin": "lí bù kāi",
+        "meaning": "không thể tách rời"
+    },
+    {
+        "level": "HSK 4",
+        "character": "迟到【遲到】",
+        "pinyin": "chídào",
+        "meaning": "muộn, đến muộn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "闹钟【鬧鍾】",
+        "pinyin": "nào zhōng",
+        "meaning": "đồng hồ báo thức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "陆续【陸續】",
+        "pinyin": "lùxù",
+        "meaning": "liên tục, liên tiếp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无【無】",
+        "pinyin": "wú",
+        "meaning": "không, vô"
+    },
+    {
+        "level": "HSK 4",
+        "character": "烦【煩】",
+        "pinyin": "fán",
+        "meaning": "phiền"
+    },
+    {
+        "level": "HSK 4",
+        "character": "穷【窮】",
+        "pinyin": "qióng",
+        "meaning": "nghèo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "空",
+        "pinyin": "kòng",
+        "meaning": "(Động) khuyết; trống\n(Tính) trống; không"
+    },
+    {
+        "level": "HSK 4",
+        "character": "笨",
+        "pinyin": "bèn",
+        "meaning": "ngốc nghếch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "倒闭【倒閉】",
+        "pinyin": "dǎobì",
+        "meaning": "phá sản, đóng cửa, vỡ nợ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "做梦【做夢】",
+        "pinyin": "zuò mèng",
+        "meaning": "nằm mơ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "单调【單調】",
+        "pinyin": "dāndiào",
+        "meaning": "đơn điệu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "受不了",
+        "pinyin": "shòubuliǎo",
+        "meaning": "không chịu nổi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "垃圾",
+        "pinyin": "lā jī",
+        "meaning": "rác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "失业【失業】",
+        "pinyin": "shīyè",
+        "meaning": "thất nghiệp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "失望",
+        "pinyin": "shīwàng",
+        "meaning": "thất vọng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "失败【失敗】",
+        "pinyin": "shībài",
+        "meaning": "thất bại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "恶心【噁心】",
+        "pinyin": "ěxin",
+        "meaning": "buồn nôn, ghê tởm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "教训【教訓】",
+        "pinyin": "jiàoxùn",
+        "meaning": "dạy bảo, giáo huấn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无法【無法】",
+        "pinyin": "wú fǎ",
+        "meaning": "hết cách, không còn cách nào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无聊【無聊】",
+        "pinyin": "wúliáo",
+        "meaning": "nhạt nhẽo, vô vị"
+    },
+    {
+        "level": "HSK 4",
+        "character": "没法儿【沒法兒】",
+        "pinyin": "méi fǎr",
+        "meaning": "hết cách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "片面【片麵】",
+        "pinyin": "piànmiàn",
+        "meaning": "phiến diện, một chiều"
+    },
+    {
+        "level": "HSK 4",
+        "character": "看不起",
+        "pinyin": "kànbuqǐ",
+        "meaning": "coi thường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "破产【破産】",
+        "pinyin": "pòchǎn",
+        "meaning": "phá sản"
+    },
+    {
+        "level": "HSK 4",
+        "character": "粗心",
+        "pinyin": "cūxīn",
+        "meaning": "cẩu thả, sơ ý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "过分【過分】",
+        "pinyin": "guòfèn",
+        "meaning": "quá đáng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "梦【夢】",
+        "pinyin": "mèng",
+        "meaning": "mơ, mơ ước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "花",
+        "pinyin": "huā",
+        "meaning": "Đóa hoa, bông hoa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "诗【詩】",
+        "pinyin": "shī",
+        "meaning": "thơ, thơ ca"
+    },
+    {
+        "level": "HSK 4",
+        "character": "开花【開花】",
+        "pinyin": "kāi huā",
+        "meaning": "nở, nở hoa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "影子",
+        "pinyin": "yǐngzi",
+        "meaning": "bóng, bóng dáng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "情景",
+        "pinyin": "qíngjǐng",
+        "meaning": "cảnh tượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "想象",
+        "pinyin": "xiǎngxiàng",
+        "meaning": "tưởng tượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "日记【日記】",
+        "pinyin": "rìjì",
+        "meaning": "nhật ký"
+    },
+    {
+        "level": "HSK 4",
+        "character": "森林",
+        "pinyin": "sēnlín",
+        "meaning": "rừng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "电动车【電動車】",
+        "pinyin": "diàn dòng chē",
+        "meaning": "xe điện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "眼里【眼裡/裏】",
+        "pinyin": "yǎn lǐ",
+        "meaning": "trong mắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "眼镜【眼鏡】",
+        "pinyin": "yǎnjìng",
+        "meaning": "kính"
+    },
+    {
+        "level": "HSK 4",
+        "character": "窗台【窗檯】",
+        "pinyin": "chuāng tái",
+        "meaning": "bệ cửa sổ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "窗子",
+        "pinyin": "chuāng zi",
+        "meaning": "cửa sổ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "窗户【窗戶】",
+        "pinyin": "chuānghu",
+        "meaning": "cửa số"
+    },
+    {
+        "level": "HSK 4",
+        "character": "童话【童話】",
+        "pinyin": "tónghuà",
+        "meaning": "đồng thoại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "背景",
+        "pinyin": "bèijǐng",
+        "meaning": "bối cảnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "色彩【色綵】",
+        "pinyin": "sècǎi",
+        "meaning": "màu sắc, sắc thái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "遇见【遇見】",
+        "pinyin": "yù jiàn",
+        "meaning": "gặp phải, gặp mặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "镜头【鏡頭】",
+        "pinyin": "jìngtóu",
+        "meaning": "camera"
+    },
+    {
+        "level": "HSK 4",
+        "character": "镜子【鏡子】",
+        "pinyin": "jìngzi",
+        "meaning": "gương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "阳台【陽檯】",
+        "pinyin": "yángtái",
+        "meaning": "sân thượng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "风景【風景】",
+        "pinyin": "fēngjǐng",
+        "meaning": "phong cảnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "鲜花【鮮花】",
+        "pinyin": "xiān huā",
+        "meaning": "hoa tươi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "局【侷】",
+        "pinyin": "jú",
+        "meaning": "tình hình, hoàn cảnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "户【戶】",
+        "pinyin": "hù",
+        "meaning": "hộ, nhà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "此",
+        "pinyin": "cǐ",
+        "meaning": "này, đây"
+    },
+    {
+        "level": "HSK 4",
+        "character": "盘【盤】",
+        "pinyin": "pán",
+        "meaning": "đĩa, khay, mâm (lượng từ)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "箱",
+        "pinyin": "xiāng",
+        "meaning": "hộp, hòm, thùng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "自",
+        "pinyin": "zì",
+        "meaning": "tự mình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "个体【個體】",
+        "pinyin": "gètǐ",
+        "meaning": "cá thể"
+    },
+    {
+        "level": "HSK 4",
+        "character": "二手",
+        "pinyin": "èr shǒu",
+        "meaning": "cũ, hàng dùng lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "人家【人傢】",
+        "pinyin": "rénjiā",
+        "meaning": "người ta"
+    },
+    {
+        "level": "HSK 4",
+        "character": "传统【傳統】",
+        "pinyin": "chuántǒng",
+        "meaning": "truyền thống"
+    },
+    {
+        "level": "HSK 4",
+        "character": "公元",
+        "pinyin": "gōngyuán",
+        "meaning": "công nguyên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "内部【內部】",
+        "pinyin": "nèibù",
+        "meaning": "nội bộ, bên trong"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大陆【大陸】",
+        "pinyin": "dà lù",
+        "meaning": "lục địa, đại lục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "官方",
+        "pinyin": "guānfāng",
+        "meaning": "chính thức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宝贝【寶貝】",
+        "pinyin": "bǎobèi",
+        "meaning": "bảo bối, cục cưng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "平均",
+        "pinyin": "píngjūn",
+        "meaning": "bình quân, trung bình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "平方",
+        "pinyin": "píngfāng",
+        "meaning": "mét vuông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "微信",
+        "pinyin": "wēi xìn",
+        "meaning": "WeChat"
+    },
+    {
+        "level": "HSK 4",
+        "character": "手里【手裡/裏】",
+        "pinyin": "shǒu lǐ",
+        "meaning": "trong tay"
+    },
+    {
+        "level": "HSK 4",
+        "character": "移动【移動】",
+        "pinyin": "yídòng",
+        "meaning": "di chuyển, chuyển dời"
+    },
+    {
+        "level": "HSK 4",
+        "character": "空间【空間】",
+        "pinyin": "kōngjiān",
+        "meaning": "không gian"
+    },
+    {
+        "level": "HSK 4",
+        "character": "系统【繫統】",
+        "pinyin": "xìtǒng",
+        "meaning": "hệ thống"
+    },
+    {
+        "level": "HSK 4",
+        "character": "统一【統一】",
+        "pinyin": "tǒngyī",
+        "meaning": "thống nhất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "网络【網絡】",
+        "pinyin": "wǎngluò",
+        "meaning": "mạng, internet"
+    },
+    {
+        "level": "HSK 4",
+        "character": "泪【淚】",
+        "pinyin": "lèi",
+        "meaning": "nước mắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "火",
+        "pinyin": "huǒ",
+        "meaning": "lửa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "烧【燒】",
+        "pinyin": "shāo",
+        "meaning": "đốt, thiêu, nấu, nướng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "盐【鹽】",
+        "pinyin": "yán",
+        "meaning": "muối"
+    },
+    {
+        "level": "HSK 4",
+        "character": "辣",
+        "pinyin": "là",
+        "meaning": "cay, nóng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "酸",
+        "pinyin": "suān",
+        "meaning": "chua"
+    },
+    {
+        "level": "HSK 4",
+        "character": "充电【充電】",
+        "pinyin": "chōng diàn",
+        "meaning": "nạp điện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "充电器【充電器】",
+        "pinyin": "chōngdiànqì",
+        "meaning": "cục sạc, bộ nạp điện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "加油站",
+        "pinyin": "jiāyóuzhàn",
+        "meaning": "cây xăng, trạm xăng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "发烧【髮燒】",
+        "pinyin": "fāshāo",
+        "meaning": "sốt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "开水【開水】",
+        "pinyin": "kāishuǐ",
+        "meaning": "nước sôi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "打雷",
+        "pinyin": "dǎ léi",
+        "meaning": "sét đánh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "暖气【暖氣】",
+        "pinyin": "nuǎn qì",
+        "meaning": "lò sưởi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "汽水",
+        "pinyin": "qì shuǐ",
+        "meaning": "nước có ga"
+    },
+    {
+        "level": "HSK 4",
+        "character": "汽油",
+        "pinyin": "qìyóu",
+        "meaning": "xăng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "泪水【淚水】",
+        "pinyin": "lèi shuǐ",
+        "meaning": "nước mắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "灯光【燈光】",
+        "pinyin": "dēng guāng",
+        "meaning": "ánh đèn, sáng đèn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "燃料",
+        "pinyin": "rán liào",
+        "meaning": "chất đốt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "燃烧【燃燒】",
+        "pinyin": "ránshāo",
+        "meaning": "đốt cháy, bùng cháy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "电灯【電燈】",
+        "pinyin": "diàn dēng",
+        "meaning": "đèn địện"
+    },
+    {
+        "level": "HSK 4",
+        "character": "眼泪【眼淚】",
+        "pinyin": "yǎn lèi",
+        "meaning": "nước mắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "着火【著火】",
+        "pinyin": "zháohuǒ",
+        "meaning": "cháy, bốc cháy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "闪电【閃電】",
+        "pinyin": "shǎndiàn",
+        "meaning": "chớp, chớp nhoáng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "定",
+        "pinyin": "dìng",
+        "meaning": "ổn định, xác định, quyết định, đặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "得",
+        "pinyin": "děi",
+        "meaning": "phải, cần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "投",
+        "pinyin": "tóu",
+        "meaning": "ném, quăng, gửi, đi vào"
+    },
+    {
+        "level": "HSK 4",
+        "character": "王",
+        "pinyin": "wáng",
+        "meaning": "vua, chúa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "结【結】",
+        "pinyin": "jié",
+        "meaning": "tết, bện, đan, thắt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "获【穫】",
+        "pinyin": "huò",
+        "meaning": "đạt được, giành được, bắt giữ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "败【敗】",
+        "pinyin": "bài",
+        "meaning": "thua, bại, thất bại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "亚运会【亞運會】",
+        "pinyin": "yà yùn huì",
+        "meaning": "Á vận hội"
+    },
+    {
+        "level": "HSK 4",
+        "character": "利益",
+        "pinyin": "lìyì",
+        "meaning": "lợi ích"
+    },
+    {
+        "level": "HSK 4",
+        "character": "奖金【獎金】",
+        "pinyin": "jiǎngjīn",
+        "meaning": "tiền thưởng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "录取【彔取】",
+        "pinyin": "lùqǔ",
+        "meaning": "nhận vào, tuyển chọn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "征服【徵服】",
+        "pinyin": "zhēngfú",
+        "meaning": "chinh phục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "打败【打敗】",
+        "pinyin": "dǎ bài",
+        "meaning": "đánh bại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "收益",
+        "pinyin": "shōuyì",
+        "meaning": "lợi ích, thu lợi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "收获【收穫】",
+        "pinyin": "shōuhuò",
+        "meaning": "thu hoạch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "比分",
+        "pinyin": "bǐ fēn",
+        "meaning": "điểm số, tỉ số"
+    },
+    {
+        "level": "HSK 4",
+        "character": "积累【積纍】",
+        "pinyin": "jīlěi",
+        "meaning": "tích luỹ, gom góp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "究竟",
+        "pinyin": "jiūjìng",
+        "meaning": "rốt cuộc, cuối cùng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "结论【結論】",
+        "pinyin": "jiélùn",
+        "meaning": "kết luận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "获取【穫取】",
+        "pinyin": "huò qǔ",
+        "meaning": "thu được, giành được"
+    },
+    {
+        "level": "HSK 4",
+        "character": "获奖【穫獎】",
+        "pinyin": "huò jiǎng",
+        "meaning": "đoạt giải"
+    },
+    {
+        "level": "HSK 4",
+        "character": "获得【穫得】",
+        "pinyin": "huòdé",
+        "meaning": "đạt được"
+    },
+    {
+        "level": "HSK 4",
+        "character": "赢得【贏得】",
+        "pinyin": "yíng dé",
+        "meaning": "giành được, giành chiến thắng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "运动会【運動會】",
+        "pinyin": "yùn dòng huì",
+        "meaning": "đại hội thể dục thể thao"
+    },
+    {
+        "level": "HSK 4",
+        "character": "松【鬆】",
+        "pinyin": "sōng",
+        "meaning": "thông, thả lỏng, nới lỏng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "根",
+        "pinyin": "gēn",
+        "meaning": "nguồn gốc, gốc rễ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "棵",
+        "pinyin": "kē",
+        "meaning": "cây, ngọn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "江",
+        "pinyin": "jiāng",
+        "meaning": "sông, dòng sông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "玉",
+        "pinyin": "yù",
+        "meaning": "ngọc, ngọc thạch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "种【種】",
+        "pinyin": "zhòng",
+        "meaning": "trồng, trồng trọt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "原料",
+        "pinyin": "yuánliào",
+        "meaning": "nguyên liệu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "叶子【葉子】",
+        "pinyin": "yèzi",
+        "meaning": "lá cây"
+    },
+    {
+        "level": "HSK 4",
+        "character": "土地",
+        "pinyin": "tǔdì",
+        "meaning": "đất, đất đai"
+    },
+    {
+        "level": "HSK 4",
+        "character": "塑料",
+        "pinyin": "sù liào",
+        "meaning": "nhựa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宝石【寶石】",
+        "pinyin": "bǎo shí",
+        "meaning": "đá quý, bảo thạch, ngọc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "常识【常識】",
+        "pinyin": "chángshí",
+        "meaning": "thường thức, kiến thức chung"
+    },
+    {
+        "level": "HSK 4",
+        "character": "松树【鬆樹】",
+        "pinyin": "sōng shù",
+        "meaning": "cây thông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "树叶【樹葉】",
+        "pinyin": "shù yè",
+        "meaning": "lá cây"
+    },
+    {
+        "level": "HSK 4",
+        "character": "树林【樹林】",
+        "pinyin": "shù lín",
+        "meaning": "rừng cây"
+    },
+    {
+        "level": "HSK 4",
+        "character": "植物",
+        "pinyin": "zhíwù",
+        "meaning": "thực vật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "玉米",
+        "pinyin": "yùmǐ",
+        "meaning": "ngô, bắp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "种植【種植】",
+        "pinyin": "zhòngzhí",
+        "meaning": "trồng, trồng trọt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "粮食【糧食】",
+        "pinyin": "liángshi",
+        "meaning": "lương thực, thức ăn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "茶叶【茶葉】",
+        "pinyin": "chá yè",
+        "meaning": "lá trà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "药物【藥物】",
+        "pinyin": "yào wù",
+        "meaning": "thuốc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "虫子【蟲子】",
+        "pinyin": "chóng zi",
+        "meaning": "sâu, côn trùng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "豆腐",
+        "pinyin": "dòufu",
+        "meaning": "đậu phụ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "划【劃】",
+        "pinyin": "huá",
+        "meaning": "chèo, bơi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "弯【彎】",
+        "pinyin": "wān",
+        "meaning": "cong, ngoằn ngoèo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "打",
+        "pinyin": "dá",
+        "meaning": "tá (lượng từ)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "移",
+        "pinyin": "yí",
+        "meaning": "di chuyển, di động"
+    },
+    {
+        "level": "HSK 4",
+        "character": "使劲【使勁】",
+        "pinyin": "shǐ jìn",
+        "meaning": "ra sức, gắng sức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "分手",
+        "pinyin": "fēnshǒu",
+        "meaning": "chia tay"
+    },
+    {
+        "level": "HSK 4",
+        "character": "动摇【動搖】",
+        "pinyin": "dòng yáo",
+        "meaning": "dao động, lung lay"
+    },
+    {
+        "level": "HSK 4",
+        "character": "台上【檯上】",
+        "pinyin": "tái shàng",
+        "meaning": "trên sân khấu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "尽力【儘力】",
+        "pinyin": "jìnlì",
+        "meaning": "tận lực, cố hết sức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "尽快【儘快】",
+        "pinyin": "jǐnkuài",
+        "meaning": "nhanh chóng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "急忙",
+        "pinyin": "jímáng",
+        "meaning": "vội vàng, hấp tấp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "抓紧【抓緊】",
+        "pinyin": "zhuājǐn",
+        "meaning": "nắm chắc, nắm vững"
+    },
+    {
+        "level": "HSK 4",
+        "character": "摆动【擺動】",
+        "pinyin": "bǎi dòng",
+        "meaning": "đong đưa, lắc lư"
+    },
+    {
+        "level": "HSK 4",
+        "character": "着急【著急】",
+        "pinyin": "zháojí",
+        "meaning": "vội vàng, gấp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "立即",
+        "pinyin": "lìjí",
+        "meaning": "lập tức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "被迫",
+        "pinyin": "bèi pò",
+        "meaning": "bị ép, bắt buộc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "转动【轉動】",
+        "pinyin": "zhuǎn dòng",
+        "meaning": "xoay; quay (hoạt động cơ thể)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "转弯【轉彎】",
+        "pinyin": "zhuǎn wān",
+        "meaning": "rẽ, ngoặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "转移【轉移】",
+        "pinyin": "zhuǎnyí",
+        "meaning": "đổi vị trí, thay đổi vị trí"
+    },
+    {
+        "level": "HSK 4",
+        "character": "转身【轉身】",
+        "pinyin": "zhuǎn shēn",
+        "meaning": "quay người, quay mình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "迅速",
+        "pinyin": "xùnsù",
+        "meaning": "nhanh chóng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "迫切",
+        "pinyin": "pòqiè",
+        "meaning": "cấp bách, cấp thiết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "逐步",
+        "pinyin": "zhúbù",
+        "meaning": "từng bước, lần lượt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "随手【隨手】",
+        "pinyin": "suíshǒu",
+        "meaning": "tiện tay, thuận tay"
+    },
+    {
+        "level": "HSK 4",
+        "character": "伙【夥】",
+        "pinyin": "huǒ",
+        "meaning": "nhóm, bè"
+    },
+    {
+        "level": "HSK 4",
+        "character": "丈夫",
+        "pinyin": "zhàngfu",
+        "meaning": "chồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大众【大眾/衆】",
+        "pinyin": "dà zhòng",
+        "meaning": "quần chúng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大妈【大媽】",
+        "pinyin": "dà mā",
+        "meaning": "bác, bác gái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大姐",
+        "pinyin": "dà jiě",
+        "meaning": "chị cả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "夫人",
+        "pinyin": "fūrén",
+        "meaning": "phu nhân"
+    },
+    {
+        "level": "HSK 4",
+        "character": "夫妇【夫婦】",
+        "pinyin": "fūfù",
+        "meaning": "vợ chồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "夫妻",
+        "pinyin": "fū qī",
+        "meaning": "vợ chồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "女士",
+        "pinyin": "nǚshì",
+        "meaning": "phụ nữ, quý bà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "妻子",
+        "pinyin": "qīzi",
+        "meaning": "vợ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "姐妹",
+        "pinyin": "jiě mèi",
+        "meaning": "chị em"
+    },
+    {
+        "level": "HSK 4",
+        "character": "婚礼【婚禮】",
+        "pinyin": "hūnlǐ",
+        "meaning": "hôn lễ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "孙女【孫女】",
+        "pinyin": "sūn nǚ",
+        "meaning": "cháu gái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "孙子【孫子】",
+        "pinyin": "sūnzi",
+        "meaning": "cháu trai"
+    },
+    {
+        "level": "HSK 4",
+        "character": "宝宝【寶寶】",
+        "pinyin": "bǎo bao",
+        "meaning": "cục cưng, bé cưng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "新娘【新孃】",
+        "pinyin": "xīnniáng",
+        "meaning": "cô dâu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "新郎",
+        "pinyin": "xīnláng",
+        "meaning": "chú rể"
+    },
+    {
+        "level": "HSK 4",
+        "character": "相处【相處】",
+        "pinyin": "xiāngchǔ",
+        "meaning": "chung sống, ở với nhau"
+    },
+    {
+        "level": "HSK 4",
+        "character": "穷人【窮人】",
+        "pinyin": "qióng rén",
+        "meaning": "người nghèo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "老公",
+        "pinyin": "lǎo gōng",
+        "meaning": "chồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "老婆",
+        "pinyin": "lǎopó",
+        "meaning": "vợ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "老家【老傢】",
+        "pinyin": "lǎo jiā",
+        "meaning": "quê nhà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "遗产【遺産】",
+        "pinyin": "yíchǎn",
+        "meaning": "di sản"
+    },
+    {
+        "level": "HSK 4",
+        "character": "阿姨",
+        "pinyin": "āyí",
+        "meaning": "dì"
+    },
+    {
+        "level": "HSK 4",
+        "character": "冰",
+        "pinyin": "bīng",
+        "meaning": "đá, băng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "季",
+        "pinyin": "jì",
+        "meaning": "mùa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "上个月【上個月】",
+        "pinyin": "shàng gè yuè",
+        "meaning": "tháng trước"
+    },
+    {
+        "level": "HSK 4",
+        "character": "主题【主題】",
+        "pinyin": "zhǔtí",
+        "meaning": "chủ đề"
+    },
+    {
+        "level": "HSK 4",
+        "character": "儿童【兒童】",
+        "pinyin": "értóng",
+        "meaning": "nhi đồng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "冬季【鼕季】",
+        "pinyin": "dōng jì",
+        "meaning": "mùa đông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "冰雪",
+        "pinyin": "bīng xuě",
+        "meaning": "băng tuyết"
+    },
+    {
+        "level": "HSK 4",
+        "character": "夏季",
+        "pinyin": "xià jì",
+        "meaning": "mùa hè"
+    },
+    {
+        "level": "HSK 4",
+        "character": "季度",
+        "pinyin": "jìdù",
+        "meaning": "quý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "季节【季節】",
+        "pinyin": "jìjié",
+        "meaning": "mùa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "寒假",
+        "pinyin": "hánjià",
+        "meaning": "nghỉ đông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "寒冷",
+        "pinyin": "hán lěng",
+        "meaning": "lạnh lẽo, lạnh giá, rét mướt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "度过【度過】",
+        "pinyin": "dùguò",
+        "meaning": "trải qua"
+    },
+    {
+        "level": "HSK 4",
+        "character": "操场【操場】",
+        "pinyin": "cāochǎng",
+        "meaning": "thao trường, bãi tập"
+    },
+    {
+        "level": "HSK 4",
+        "character": "春季",
+        "pinyin": "chūn jì",
+        "meaning": "mùa xuân"
+    },
+    {
+        "level": "HSK 4",
+        "character": "暑假",
+        "pinyin": "shǔ jià",
+        "meaning": "kỳ nghỉ hè"
+    },
+    {
+        "level": "HSK 4",
+        "character": "月底",
+        "pinyin": "yuè dǐ",
+        "meaning": "cuối tháng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "期末",
+        "pinyin": "qī mò",
+        "meaning": "cuối kỳ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "秋季【鞦季】",
+        "pinyin": "qiū jì",
+        "meaning": "mùa thu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "童年",
+        "pinyin": "tóng nián",
+        "meaning": "đồng niên, cùng lứa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "近代",
+        "pinyin": "jìndài",
+        "meaning": "cận đại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "问候【問候】",
+        "pinyin": "wènhòu",
+        "meaning": "hỏi thăm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "青春",
+        "pinyin": "qīngchūn",
+        "meaning": "thanh xuân, tuổi trẻ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "风格【風格】",
+        "pinyin": "fēnggé",
+        "meaning": "phong cách"
+    },
+    {
+        "level": "HSK 4",
+        "character": "兵",
+        "pinyin": "bīng",
+        "meaning": "binh, binh lính"
+    },
+    {
+        "level": "HSK 4",
+        "character": "阵【陣】",
+        "pinyin": "zhèn",
+        "meaning": "trận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "争论【爭論】",
+        "pinyin": "zhēnglùn",
+        "meaning": "tranh luận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "伙伴【夥伴】",
+        "pinyin": "huǒbàn",
+        "meaning": "cộng sự, đối tác"
+    },
+    {
+        "level": "HSK 4",
+        "character": "伤害【傷害】",
+        "pinyin": "shānghài",
+        "meaning": "làm hại, làm tổn thương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "历史【曆史】",
+        "pinyin": "lìshǐ",
+        "meaning": "lịch sử"
+    },
+    {
+        "level": "HSK 4",
+        "character": "器官",
+        "pinyin": "qìguān",
+        "meaning": "cơ quan, nội tạng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "地下",
+        "pinyin": "dì xià",
+        "meaning": "ngầm, trong lòng đất"
+    },
+    {
+        "level": "HSK 4",
+        "character": "士兵",
+        "pinyin": "shìbīng",
+        "meaning": "binh sĩ, binh lính"
+    },
+    {
+        "level": "HSK 4",
+        "character": "形势【形勢】",
+        "pinyin": "xíngshì",
+        "meaning": "tình hình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "战争【戰爭】",
+        "pinyin": "zhànzhēng",
+        "meaning": "chiến tranh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "战士【戰士】",
+        "pinyin": "zhàn shì",
+        "meaning": "chiến sĩ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "战斗【戰鬥】",
+        "pinyin": "zhàndòu",
+        "meaning": "chiến đấu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "战胜【戰勝】",
+        "pinyin": "zhàn shèng",
+        "meaning": "chiến thắng, thắng lợi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "手术【手術】",
+        "pinyin": "shǒushù",
+        "meaning": "phẫu thuật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "护士【護士】",
+        "pinyin": "hùshi",
+        "meaning": "y tá"
+    },
+    {
+        "level": "HSK 4",
+        "character": "指挥【指揮】",
+        "pinyin": "zhǐhuī",
+        "meaning": "chỉ huy, chỉ đạo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "敌人【敵人】",
+        "pinyin": "dírén",
+        "meaning": "kẻ địch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "气球【氣球】",
+        "pinyin": "qì qiú",
+        "meaning": "bóng hơi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "英勇",
+        "pinyin": "yīngyǒng",
+        "meaning": "anh dũng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "角色",
+        "pinyin": "juésè",
+        "meaning": "vai diễn, vai trò"
+    },
+    {
+        "level": "HSK 4",
+        "character": "语音【語音】",
+        "pinyin": "yǔ yīn",
+        "meaning": "ngữ âm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "运动员【運動員】",
+        "pinyin": "yùn dòng yuán",
+        "meaning": "vận động viên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "骨头【骨頭】",
+        "pinyin": "gǔtou",
+        "meaning": "xương"
+    },
+    {
+        "level": "HSK 4",
+        "character": "帅【帥】",
+        "pinyin": "shuài",
+        "meaning": "đẹp trai"
+    },
+    {
+        "level": "HSK 4",
+        "character": "交际【交際】",
+        "pinyin": "jiāojì",
+        "meaning": "giao tiếp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "兄弟",
+        "pinyin": "xiōngdì",
+        "meaning": "anh em"
+    },
+    {
+        "level": "HSK 4",
+        "character": "叔叔",
+        "pinyin": "shūshu",
+        "meaning": "chú"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大哥",
+        "pinyin": "dà gē",
+        "meaning": "đại ca, anh cả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大型",
+        "pinyin": "dàxíng",
+        "meaning": "cỡ lớn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大爷【大爺】",
+        "pinyin": "dà ye",
+        "meaning": "ông cụ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "天真",
+        "pinyin": "tiānzhēn",
+        "meaning": "ngây thơ, hồn nhiên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "小伙子【小夥子】",
+        "pinyin": "xiǎohuǒzi",
+        "meaning": "cậu nhóc, đứa trẻ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "帅哥【帥哥】",
+        "pinyin": "shuài gē",
+        "meaning": "trai đẹp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "成人",
+        "pinyin": "chéngrén",
+        "meaning": "nên người, trưởng thành"
+    },
+    {
+        "level": "HSK 4",
+        "character": "拍照",
+        "pinyin": "pāi zhào",
+        "meaning": "chụp ảnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "数码【數碼】",
+        "pinyin": "shùmǎ",
+        "meaning": "kỹ thuật số"
+    },
+    {
+        "level": "HSK 4",
+        "character": "模型",
+        "pinyin": "móxíng",
+        "meaning": "mô hình, khuôn mẫu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "模特儿【模特兒】",
+        "pinyin": "mó tèr",
+        "meaning": "người mẫu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "男士",
+        "pinyin": "nán shì",
+        "meaning": "quý ông"
+    },
+    {
+        "level": "HSK 4",
+        "character": "男女",
+        "pinyin": "nán nǚ",
+        "meaning": "nam nữ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "相片",
+        "pinyin": "xiàng piàn",
+        "meaning": "ảnh, bức ảnh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "神话【神話】",
+        "pinyin": "shénhuà",
+        "meaning": "thần thoại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "约会【約會】",
+        "pinyin": "yuēhuì",
+        "meaning": "hẹn hò"
+    },
+    {
+        "level": "HSK 4",
+        "character": "美女",
+        "pinyin": "měi nǚ",
+        "meaning": "người đẹp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "胖子",
+        "pinyin": "pàng zi",
+        "meaning": "người béo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "造型",
+        "pinyin": "zàoxíng",
+        "meaning": "tạo hình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "登",
+        "pinyin": "dēng",
+        "meaning": "trèo, leo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "轮【輪】",
+        "pinyin": "lún",
+        "meaning": "bánh xe, vòng, luân phiên"
+    },
+    {
+        "level": "HSK 4",
+        "character": "上楼【上樓】",
+        "pinyin": "shàng lóu",
+        "meaning": "lên tầng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "下楼【下樓】",
+        "pinyin": "xià lóu",
+        "meaning": "xuống tầng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "倒车【倒車】",
+        "pinyin": "dǎo chē",
+        "meaning": "chuyển xe"
+    },
+    {
+        "level": "HSK 4",
+        "character": "列车【列車】",
+        "pinyin": "lièchē",
+        "meaning": "tàu (các loại xe có toa)"
+    },
+    {
+        "level": "HSK 4",
+        "character": "前头【前頭】",
+        "pinyin": "qián tou",
+        "meaning": "phía trước, trước mặt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "台阶【檯階】",
+        "pinyin": "táijiē",
+        "meaning": "bậc thềm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "地面【地麵】",
+        "pinyin": "dì miàn",
+        "meaning": "mặt đất, sàn nhà"
+    },
+    {
+        "level": "HSK 4",
+        "character": "堵车【堵車】",
+        "pinyin": "dǔchē",
+        "meaning": "tắc đường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大巴",
+        "pinyin": "dà bā",
+        "meaning": "xe buýt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大楼【大樓】",
+        "pinyin": "dà lóu",
+        "meaning": "cao ốc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "巴士",
+        "pinyin": "bā shì",
+        "meaning": "xe buýt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "楼梯【樓梯】",
+        "pinyin": "lóu tī",
+        "meaning": "cầu thang"
+    },
+    {
+        "level": "HSK 4",
+        "character": "步行",
+        "pinyin": "bù xíng",
+        "meaning": "đi bộ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "电梯【電梯】",
+        "pinyin": "diàntī",
+        "meaning": "thang máy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "航班",
+        "pinyin": "hángbān",
+        "meaning": "chuyến bay"
+    },
+    {
+        "level": "HSK 4",
+        "character": "轮子【輪子】",
+        "pinyin": "lún zi",
+        "meaning": "bánh xe"
+    },
+    {
+        "level": "HSK 4",
+        "character": "轮椅【輪椅】",
+        "pinyin": "lún yǐ",
+        "meaning": "xe lăn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "轮船【輪船】",
+        "pinyin": "lúnchuán",
+        "meaning": "ca-nô"
+    },
+    {
+        "level": "HSK 4",
+        "character": "途中",
+        "pinyin": "tú zhōng",
+        "meaning": "trên thường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "长途【長途】",
+        "pinyin": "chángtú",
+        "meaning": "đường dài, đường trường"
+    },
+    {
+        "level": "HSK 4",
+        "character": "陆地【陸地】",
+        "pinyin": "lùdì",
+        "meaning": "đất liền, lục địa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "高铁【高鐵】",
+        "pinyin": "gāo tiě",
+        "meaning": "đường sắt cao tốc"
+    },
+    {
+        "level": "HSK 4",
+        "character": "含",
+        "pinyin": "hán",
+        "meaning": "gồm, chứa, nén"
+    },
+    {
+        "level": "HSK 4",
+        "character": "牌",
+        "pinyin": "pái",
+        "meaning": "bảng hiệu, nhãn hiệu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "着【著】",
+        "pinyin": "zháo",
+        "meaning": "sáng, bốc cháy; được, trúng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "业余【業餘】",
+        "pinyin": "yèyú",
+        "meaning": "rảnh rỗi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "了不起",
+        "pinyin": "liǎobuqǐ",
+        "meaning": "giỏi, lợi hại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "了解",
+        "pinyin": "liǎojiě",
+        "meaning": "hiểu rõ, biết rõ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "典型",
+        "pinyin": "diǎnxíng",
+        "meaning": "điển hình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "动画片【動畫片】",
+        "pinyin": "dònghuàpiàn",
+        "meaning": "phim hoạt hình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "名人",
+        "pinyin": "míng rén",
+        "meaning": "người nổi tiếng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "名牌儿【名牌兒】",
+        "pinyin": "míng páir",
+        "meaning": "nhãn hiệu nổi tiếng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "善于【善於】",
+        "pinyin": "shànyú",
+        "meaning": "giỏi về, sở trường về"
+    },
+    {
+        "level": "HSK 4",
+        "character": "多年",
+        "pinyin": "duō nián",
+        "meaning": "nhiều năm"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大规模【大規模】",
+        "pinyin": "dà guī mó",
+        "meaning": "quy mô lớn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "实用【實用】",
+        "pinyin": "shíyòng",
+        "meaning": "thực dụng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "显著【顯著】",
+        "pinyin": "xiǎnzhù",
+        "meaning": "rõ rệt, nổi bật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "概括",
+        "pinyin": "gàikuò",
+        "meaning": "tóm tắt, khái quát"
+    },
+    {
+        "level": "HSK 4",
+        "character": "流传【流傳】",
+        "pinyin": "liúchuán",
+        "meaning": "lưu truyền"
+    },
+    {
+        "level": "HSK 4",
+        "character": "熟练【熟練】",
+        "pinyin": "shúliàn",
+        "meaning": "thông thạo, thuần thục"
+    },
+    {
+        "level": "HSK 4",
+        "character": "经典【經典】",
+        "pinyin": "jīngdiǎn",
+        "meaning": "kinh điển"
+    },
+    {
+        "level": "HSK 4",
+        "character": "著作【着作】",
+        "pinyin": "zhùzuò",
+        "meaning": "tác phẩm nổi tiếng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "著名【着名】",
+        "pinyin": "zhùmíng",
+        "meaning": "trứ danh, có tiếng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "议论【議論】",
+        "pinyin": "yìlùn",
+        "meaning": "nghị luận"
+    },
+    {
+        "level": "HSK 4",
+        "character": "记载【記載】",
+        "pinyin": "jìzǎi",
+        "meaning": "ghi chép, ghi lại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "诗人【詩人】",
+        "pinyin": "shī rén",
+        "meaning": "nhà thơ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "编【編】",
+        "pinyin": "biān",
+        "meaning": "thắt, bện, phân chia, biên soạn, thêu dệt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "会计【會計】",
+        "pinyin": "kuàijì",
+        "meaning": "kế toán"
+    },
+    {
+        "level": "HSK 4",
+        "character": "内科【內科】",
+        "pinyin": "nèikē",
+        "meaning": "nội khoa"
+    },
+    {
+        "level": "HSK 4",
+        "character": "医学【醫學】",
+        "pinyin": "yī xué",
+        "meaning": "y học"
+    },
+    {
+        "level": "HSK 4",
+        "character": "奖学金【獎學金】",
+        "pinyin": "jiǎng xué jīn",
+        "meaning": "học bổng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "学分【學分】",
+        "pinyin": "xué fēn",
+        "meaning": "tín chỉ, học phần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "学年【學年】",
+        "pinyin": "xué nián",
+        "meaning": "năm học"
+    },
+    {
+        "level": "HSK 4",
+        "character": "学时【學時】",
+        "pinyin": "xué shí",
+        "meaning": "tiết học"
+    },
+    {
+        "level": "HSK 4",
+        "character": "学术【學術】",
+        "pinyin": "xuéshù",
+        "meaning": "học thuật"
+    },
+    {
+        "level": "HSK 4",
+        "character": "学问【學問】",
+        "pinyin": "xuéwen",
+        "meaning": "học vấn, kiến thức"
+    },
+    {
+        "level": "HSK 4",
+        "character": "工程",
+        "pinyin": "gōng chéng",
+        "meaning": "công trình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "待遇",
+        "pinyin": "dàiyù",
+        "meaning": "đãi ngộ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "心理",
+        "pinyin": "xīnlǐ",
+        "meaning": "trong lòng, tâm lý"
+    },
+    {
+        "level": "HSK 4",
+        "character": "教授",
+        "pinyin": "jiàoshòu",
+        "meaning": "giáo sư"
+    },
+    {
+        "level": "HSK 4",
+        "character": "日历【日曆】",
+        "pinyin": "rìlì",
+        "meaning": "lịch"
+    },
+    {
+        "level": "HSK 4",
+        "character": "本科",
+        "pinyin": "běnkē",
+        "meaning": "khoa chính quy"
+    },
+    {
+        "level": "HSK 4",
+        "character": "毕业【畢業】",
+        "pinyin": "bìyè",
+        "meaning": "tốt nghiệp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "毕业生【畢業生】",
+        "pinyin": "bì yè shēng",
+        "meaning": "sinh viên tốt nghiệp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "研究生",
+        "pinyin": "yán jiū shēng",
+        "meaning": "nghiên cứu sinh"
+    },
+    {
+        "level": "HSK 4",
+        "character": "简历【簡曆】",
+        "pinyin": "jiǎnlì",
+        "meaning": "CV, lý lịch sơ lược"
+    },
+    {
+        "level": "HSK 4",
+        "character": "统计【統計】",
+        "pinyin": "tǒngjì",
+        "meaning": "thống kê"
+    },
+    {
+        "level": "HSK 4",
+        "character": "综合【綜閤】",
+        "pinyin": "zōnghé",
+        "meaning": "hệ thống lại, tổng hợp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "论文【論文】",
+        "pinyin": "lùnwén",
+        "meaning": "luận văn"
+    },
+    {
+        "level": "HSK 4",
+        "character": "通知书【通知書】",
+        "pinyin": "tōng zhī shū",
+        "meaning": "giấy báo"
+    },
+    {
+        "level": "HSK 4",
+        "character": "些",
+        "pinyin": "xiē",
+        "meaning": "một vài, một ít"
+    },
+    {
+        "level": "HSK 4",
+        "character": "俩【倆】",
+        "pinyin": "liǎ",
+        "meaning": "hai, đôi"
+    },
+    {
+        "level": "HSK 4",
+        "character": "共",
+        "pinyin": "gòng",
+        "meaning": "chung, cùng chung, công cộng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "型",
+        "pinyin": "xíng",
+        "meaning": "khuôn, mô hình"
+    },
+    {
+        "level": "HSK 4",
+        "character": "次",
+        "pinyin": "cì",
+        "meaning": "Lần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "项【項】",
+        "pinyin": "xiàng",
+        "meaning": "mục, điều khoản"
+    },
+    {
+        "level": "HSK 4",
+        "character": "个别【個別】",
+        "pinyin": "gèbié",
+        "meaning": "cá biệt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "分为【分為】",
+        "pinyin": "fēn wéi",
+        "meaning": "chia nhỏ, chia thành"
+    },
+    {
+        "level": "HSK 4",
+        "character": "分之",
+        "pinyin": "fēn zhī",
+        "meaning": "phần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "各个【各個】",
+        "pinyin": "gè gè",
+        "meaning": "tất cả, mỗi cái"
+    },
+    {
+        "level": "HSK 4",
+        "character": "型号【型號】",
+        "pinyin": "xíng hào",
+        "meaning": "kích cỡ, quy cách, loại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "多样【多樣】",
+        "pinyin": "duō yàng",
+        "meaning": "đa dạng"
+    },
+    {
+        "level": "HSK 4",
+        "character": "多次",
+        "pinyin": "duō cì",
+        "meaning": "nhiều lần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "多种【多種】",
+        "pinyin": "duō zhǒng",
+        "meaning": "phong phú, nhiều loại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "大多",
+        "pinyin": "dà duō",
+        "meaning": "phần lớn, đa phần"
+    },
+    {
+        "level": "HSK 4",
+        "character": "小型",
+        "pinyin": "xiǎo xíng",
+        "meaning": "cỡ nhỏ, loại nhỏ"
+    },
+    {
+        "level": "HSK 4",
+        "character": "总共【總共】",
+        "pinyin": "zǒnggòng",
+        "meaning": "tổng cộng, tất cả"
+    },
+    {
+        "level": "HSK 4",
+        "character": "新型",
+        "pinyin": "xīn xíng",
+        "meaning": "loại mới"
+    },
+    {
+        "level": "HSK 4",
+        "character": "无数【無數】",
+        "pinyin": "wúshù",
+        "meaning": "vô số"
+    },
+    {
+        "level": "HSK 4",
+        "character": "种类【種類】",
+        "pinyin": "zhǒnglèi",
+        "meaning": "chủng loại, loại"
+    },
+    {
+        "level": "HSK 4",
+        "character": "类型【類型】",
+        "pinyin": "lèixíng",
+        "meaning": "loại hình, kiểu"
+    },
+    {
+        "level": "HSK 4",
+        "character": "系列【繫列】",
+        "pinyin": "xìliè",
+        "meaning": "dẫy, hàng loạt"
+    },
+    {
+        "level": "HSK 4",
+        "character": "语法【語法】",
+        "pinyin": "yǔfǎ",
+        "meaning": "ngữ pháp"
+    },
+    {
+        "level": "HSK 4",
+        "character": "阶段【階段】",
+        "pinyin": "jiēduàn",
+        "meaning": "giai đoạn, trình tự"
+    }
+]
